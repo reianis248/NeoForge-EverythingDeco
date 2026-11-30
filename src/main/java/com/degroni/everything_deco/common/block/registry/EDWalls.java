@@ -152,9 +152,7 @@ public class EDWalls {
                     .strength(0.4F)
                     .sound(SoundType.WOOL)));
 
-    public static final DeferredBlock<WallBlock> BLACKSTONE_BRICKS_WALL = registerWallBlock(
-            "blackstone_bricks_wall",
-            () -> new WallBlock(blackstoneProperties()));
+
     public static final DeferredBlock<WallBlock> RIVERSTONE_WALL = registerWallBlock(
             "riverstone_wall",
             () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
@@ -164,6 +162,16 @@ public class EDWalls {
     public static final DeferredBlock<WallBlock> WETSTONE_WALL = registerWallBlock(
             "wetstone_wall",
             () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+
+    public static final DeferredBlock<WallBlock> BLACKSTONE_BRICKS_WALL = registerWallBlock(
+            "blackstone_bricks_wall",
+            () -> new WallBlock(blackstoneProperties()));
+    public static final DeferredBlock<WallBlock> RIVERSTONE_BRICKS_WALL = registerWallBlock(
+            "riverstone_bricks_wall",
+            () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
+    public static final DeferredBlock<WallBlock> BIG_RIVERSTONE_BRICKS_WALL = registerWallBlock(
+            "big_riverstone_bricks_wall",
+            () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
 
 //    public static final DeferredBlock<WallBlock> RIVERSTONE_WALL = registerWallBlock(
 //            "riverstone_wall",

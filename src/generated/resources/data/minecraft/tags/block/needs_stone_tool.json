@@ -1,6 +1,8 @@
 {
   "values": [
     "everything_deco:cut_iron",
+    "everything_deco:cut_iron_stairs",
+    "everything_deco:cut_iron_slab",
     "everything_deco:chiseled_iron"
   ]
 }

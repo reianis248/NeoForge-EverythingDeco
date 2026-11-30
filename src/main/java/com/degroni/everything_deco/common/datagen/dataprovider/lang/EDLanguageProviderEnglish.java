@@ -52,16 +52,24 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDMetalBlocks.CUT_IRON_STAIRS.get(), "Cut Iron Stairs");
         add(EDMetalBlocks.CUT_IRON_SLAB.get(), "Cut Iron Slab");
         add(EDMetalBlocks.CHISELED_IRON.get(), "Chiseled Iron");
-        add(EDMetalBlocks.TIN_BLOCK.get(), "Tin Block");
+        add(EDMetalBlocks.TIN_BLOCK.get(), "Block of Tin");
         add(EDMetalBlocks.CUT_TIN.get(), "Cut Tin");
         add(EDMetalBlocks.CUT_TIN_STAIRS.get(), "Cut Tin Stairs");
         add(EDMetalBlocks.CUT_TIN_SLAB.get(), "Cut Tin Slab");
         add(EDMetalBlocks.CHISELED_TIN.get(), "Chiseled Tin");
-        add(EDMetalBlocks.BRONZE_BLOCK.get(), "Bronze Block");
+        add(EDMetalBlocks.TIN_GRATE.get(), "Tin Grate");
+        add(EDMetalBlocks.TIN_DOOR.get(), "Tin Door");
+        add(EDMetalBlocks.TIN_TRAPDOOR.get(), "Tin Trapdoor");
+        add(EDMetalBlocks.TIN_BARS.get(), "Tin Bars");
+        add(EDMetalBlocks.BRONZE_BLOCK.get(), "Block of Bronze");
         add(EDMetalBlocks.CUT_BRONZE.get(), "Cut Bronze");
         add(EDMetalBlocks.CUT_BRONZE_STAIRS.get(), "Cut Bronze Stairs");
         add(EDMetalBlocks.CUT_BRONZE_SLAB.get(), "Cut Bronze Slab");
         add(EDMetalBlocks.CHISELED_BRONZE.get(), "Chiseled Bronze");
+        add(EDMetalBlocks.BRONZE_GRATE.get(), "Bronze Grate");
+        add(EDMetalBlocks.BRONZE_DOOR.get(), "Bronze Door");
+        add(EDMetalBlocks.BRONZE_TRAPDOOR.get(), "Bronze Trapdoor");
+        add(EDMetalBlocks.BRONZE_BARS.get(), "Bronze Bars");
 
         add(EDStoneBlocks.RIVERSTONE.get(), "Riverstone");
         add(EDBuildingBlocks.RIVERSTONE_STAIRS.get(), "Riverstone Stairs");

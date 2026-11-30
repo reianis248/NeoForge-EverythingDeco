@@ -74,25 +74,47 @@ public class ClientEvents {
             SectionedItems.addItem(oresAndMaterialsSection, EDModItems.GOLD_SHEET);
             SectionedItems.addItem(oresAndMaterialsSection, EDModItems.IRON_SHEET);
 
+
             /* Building Blocks */
-            SectionedItems.addItem(oresAndMaterialsSection, EDMetalBlocks.TIN_BLOCK);
-            SectionedItems.addItem(oresAndMaterialsSection, EDMetalBlocks.BRONZE_BLOCK);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CHISELED_IRON);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_IRON);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_IRON_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_IRON_SLAB);
-            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CHISELED_IRON);
+
+            SectionedItems.addItem(oresAndMaterialsSection, EDMetalBlocks.TIN_BLOCK);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CHISELED_TIN);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_TIN);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_TIN_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_TIN_SLAB);
-            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CHISELED_TIN);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.TIN_DOOR);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.TIN_TRAPDOOR);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.TIN_BARS);
+
+            SectionedItems.addItem(oresAndMaterialsSection, EDMetalBlocks.BRONZE_BLOCK);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CHISELED_BRONZE);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.BRONZE_GRATE);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_BRONZE);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_BRONZE_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_BRONZE_SLAB);
-            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CHISELED_BRONZE);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.BRONZE_DOOR);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.BRONZE_TRAPDOOR);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.BRONZE_BARS);
+
+
 
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_SLAB);
             SectionedItems.addItem(buildingBlocksSection, EDWalls.RIVERSTONE_WALL);
+
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICKS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.RIVERSTONE_BRICKS_WALL);
+
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.BIG_RIVERSTONE_BRICKS_WALL);
 
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.DARK_RIVERSTONE_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.DARK_RIVERSTONE_SLAB);

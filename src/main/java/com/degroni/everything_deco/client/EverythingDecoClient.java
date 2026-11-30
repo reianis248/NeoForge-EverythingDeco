@@ -1,9 +1,12 @@
 package com.degroni.everything_deco.client;
 
 import com.degroni.everything_deco.EverythingDeco;
+import com.degroni.everything_deco.common.block.registry.EDMetalBlocks;
 import com.degroni.everything_deco.common.util.EverythingDecoCreativeTabs;
 import de.Roboter007.moderntabs.ModernTabs;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.ItemBlockRenderTypes;
+import net.minecraft.client.renderer.RenderType;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -35,6 +38,16 @@ public class EverythingDecoClient {
                     .sectionsEnabled(true);
 
             ModernTabs.configureTab(EverythingDecoCreativeTabs.EVERYTHING_DECO.get(), tabDesign);
+
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.BRONZE_GRATE.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.BRONZE_DOOR.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.BRONZE_TRAPDOOR.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.BRONZE_BARS.get(), RenderType.cutoutMipped());
+
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.TIN_GRATE.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.TIN_DOOR.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.TIN_TRAPDOOR.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(EDMetalBlocks.TIN_BARS.get(), RenderType.cutoutMipped());
         });
     }
 }

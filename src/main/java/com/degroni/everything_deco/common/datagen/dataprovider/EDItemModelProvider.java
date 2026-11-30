@@ -1,20 +1,22 @@
 package com.degroni.everything_deco.common.datagen.dataprovider;
 
 import com.degroni.everything_deco.EverythingDeco;
-import com.degroni.everything_deco.common.block.registry.EDBuildingBlocks;
-import com.degroni.everything_deco.common.block.registry.EDNaturalBlocks;
-import com.degroni.everything_deco.common.block.registry.EDStoneBlocks;
-import com.degroni.everything_deco.common.block.registry.EDWalls;
+import com.degroni.everything_deco.common.block.registry.*;
 import com.degroni.everything_deco.common.item.EDModItems;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.client.model.generators.ItemModelBuilder;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
+import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredBlock;
+
+import java.util.Objects;
 
 public class EDItemModelProvider extends ItemModelProvider {
     public EDItemModelProvider(PackOutput output, ExistingFileHelper existingFileHelper) {
@@ -43,11 +45,19 @@ public class EDItemModelProvider extends ItemModelProvider {
         vanillaTextureWallItem(EDWalls.STRIPPED_SMALL_CHERRY_LOG, Blocks.STRIPPED_CHERRY_LOG);
 
         wallItem(EDWalls.BLACKSTONE_BRICKS_WALL, EDBuildingBlocks.BLACKSTONE_BRICKS);
+        wallItem(EDWalls.BLACKSTONE_BRICKS_WALL, EDBuildingBlocks.BLACKSTONE_BRICKS);
+        wallItem(EDWalls.RIVERSTONE_BRICKS_WALL, EDBuildingBlocks.RIVERSTONE_BRICKS);
+        wallItem(EDWalls.BIG_RIVERSTONE_BRICKS_WALL, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS);
+
         wallItem(EDWalls.RIVERSTONE_WALL, EDStoneBlocks.RIVERSTONE);
         wallItem(EDWalls.DARK_RIVERSTONE_WALL, EDStoneBlocks.DARK_RIVERSTONE);
         wallItem(EDWalls.WETSTONE_WALL, EDStoneBlocks.WETSTONE);
 
-        basicItem(EDModItems.BRONZE_DOOR.get());
+        basicItem(EDMetalBlocks.BRONZE_DOOR.asItem());
+        basicBlockItem(EDMetalBlocks.BRONZE_BARS.asItem());
+        basicItem(EDMetalBlocks.TIN_DOOR.asItem());
+        basicBlockItem(EDMetalBlocks.TIN_BARS.asItem());
+
         basicItem(EDModItems.WHITE_SALT.get());
         basicItem(EDModItems.PINK_SALT.get());
         basicItem(EDModItems.RAW_TIN.get());
@@ -61,6 +71,16 @@ public class EDItemModelProvider extends ItemModelProvider {
         basicItem(EDModItems.IRON_SHEET.get());
 
         simpleBlockItem(EDNaturalBlocks.BLANCHED_NYLIUM.get());
+    }
+
+    public ItemModelBuilder basicBlockItem(Item item) {
+        return basicBlockItem(Objects.requireNonNull(BuiltInRegistries.ITEM.getKey(item)));
+    }
+
+    public ItemModelBuilder basicBlockItem(ResourceLocation item) {
+        return getBuilder(item.toString())
+                .parent(new ModelFile.UncheckedModelFile("item/generated"))
+                .texture("layer0", ResourceLocation.fromNamespaceAndPath(item.getNamespace(), "block/" + item.getPath()));
     }
 
     private ItemModelBuilder saplingItem(DeferredBlock<Block> item) {

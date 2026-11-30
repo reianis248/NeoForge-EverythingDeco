@@ -1,12 +1,13 @@
 package com.degroni.everything_deco.common.block.registry;
 
 import com.degroni.everything_deco.EverythingDeco;
+import com.degroni.everything_deco.common.block.helper.EDBlockSetType;
+import com.degroni.everything_deco.common.block.helper.EDDoorBlock;
+import com.degroni.everything_deco.common.block.helper.EDTrapDoorBlock;
 import com.degroni.everything_deco.common.item.EDModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SlabBlock;
-import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.*;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -47,6 +48,22 @@ public class EDMetalBlocks {
     public static final DeferredBlock<Block> CHISELED_TIN = registerMetalBlock(
             "chiseled_tin",
             () -> new Block(tinProperties()));
+    public static final DeferredBlock<Block> TIN_GRATE = registerMetalBlock(
+            "tin_grate",
+            () -> new Block(tinProperties()
+                    .noOcclusion()));
+    public static final DeferredBlock<EDDoorBlock> TIN_DOOR = registerMetalBlock(
+            "tin_door",
+            () -> new EDDoorBlock(EDBlockSetType.TIN, tinProperties()
+                    .noOcclusion()));
+    public static final DeferredBlock<EDTrapDoorBlock> TIN_TRAPDOOR = registerMetalBlock(
+            "tin_trapdoor",
+            () -> new EDTrapDoorBlock(EDBlockSetType.TIN, tinProperties()
+                    .noOcclusion()));
+    public static final DeferredBlock<IronBarsBlock> TIN_BARS = registerMetalBlock(
+            "tin_bars",
+            () -> new IronBarsBlock(tinProperties()
+                    .noOcclusion()));
 
 
     public static final DeferredBlock<Block> BRONZE_BLOCK = registerMetalBlock(
@@ -64,6 +81,22 @@ public class EDMetalBlocks {
     public static final DeferredBlock<Block> CHISELED_BRONZE = registerMetalBlock(
             "chiseled_bronze",
             () -> new Block(bronzeProperties()));
+    public static final DeferredBlock<Block> BRONZE_GRATE = registerMetalBlock(
+            "bronze_grate",
+            () -> new Block(bronzeProperties()
+                    .noOcclusion()));
+    public static final DeferredBlock<EDDoorBlock> BRONZE_DOOR = registerMetalBlock(
+            "bronze_door",
+            () -> new EDDoorBlock(EDBlockSetType.BRONZE, bronzeProperties()
+                    .noOcclusion()));
+    public static final DeferredBlock<EDTrapDoorBlock> BRONZE_TRAPDOOR = registerMetalBlock(
+            "bronze_trapdoor",
+            () -> new EDTrapDoorBlock(EDBlockSetType.BRONZE, bronzeProperties()
+                    .noOcclusion()));
+    public static final DeferredBlock<IronBarsBlock> BRONZE_BARS = registerMetalBlock(
+            "bronze_bars",
+            () -> new IronBarsBlock(bronzeProperties()
+                    .noOcclusion()));
 
 
 

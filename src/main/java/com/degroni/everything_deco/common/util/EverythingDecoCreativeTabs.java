@@ -51,24 +51,45 @@ public class EverythingDecoCreativeTabs {
                         output.accept(EDWalls.SMALL_CACTUS.get());
 
                         /* BLOCKS */
-                        output.accept(EDMetalBlocks.TIN_BLOCK.get());
-                        output.accept(EDMetalBlocks.BRONZE_BLOCK.get());
+                        // IRON
+                        output.accept(EDMetalBlocks.CHISELED_IRON.get());
                         output.accept(EDMetalBlocks.CUT_IRON.get());
                         output.accept(EDMetalBlocks.CUT_IRON_STAIRS.get());
                         output.accept(EDMetalBlocks.CUT_IRON_SLAB.get());
-                        output.accept(EDMetalBlocks.CHISELED_IRON.get());
+                        // TIN
+                        output.accept(EDMetalBlocks.TIN_BLOCK.get());
+                        output.accept(EDMetalBlocks.CHISELED_TIN.get());
+                        output.accept(EDMetalBlocks.TIN_GRATE.get());
                         output.accept(EDMetalBlocks.CUT_TIN.get());
                         output.accept(EDMetalBlocks.CUT_TIN_STAIRS.get());
                         output.accept(EDMetalBlocks.CUT_TIN_SLAB.get());
-                        output.accept(EDMetalBlocks.CHISELED_TIN.get());
+                        output.accept(EDMetalBlocks.TIN_DOOR.get());
+                        output.accept(EDMetalBlocks.TIN_TRAPDOOR.get());
+                        output.accept(EDMetalBlocks.TIN_BARS.get());
+                        // BRONZE
+                        output.accept(EDMetalBlocks.BRONZE_BLOCK.get());
+                        output.accept(EDMetalBlocks.CHISELED_BRONZE.get());
+                        output.accept(EDMetalBlocks.BRONZE_GRATE.get());
                         output.accept(EDMetalBlocks.CUT_BRONZE.get());
                         output.accept(EDMetalBlocks.CUT_BRONZE_STAIRS.get());
                         output.accept(EDMetalBlocks.CUT_BRONZE_SLAB.get());
-                        output.accept(EDMetalBlocks.CHISELED_BRONZE.get());
+                        output.accept(EDMetalBlocks.BRONZE_DOOR.get());
+                        output.accept(EDMetalBlocks.BRONZE_TRAPDOOR.get());
+                        output.accept(EDMetalBlocks.BRONZE_BARS.get());
 
                         output.accept(EDBuildingBlocks.RIVERSTONE_STAIRS.get());
                         output.accept(EDBuildingBlocks.RIVERSTONE_SLAB.get());
                         output.accept(EDWalls.RIVERSTONE_WALL.get());
+
+                        output.accept(EDBuildingBlocks.RIVERSTONE_BRICKS.get());
+                        output.accept(EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS.get());
+                        output.accept(EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB.get());
+                        output.accept(EDWalls.RIVERSTONE_BRICKS_WALL.get());
+
+                        output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get());
+                        output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS.get());
+                        output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB.get());
+                        output.accept(EDWalls.BIG_RIVERSTONE_BRICKS_WALL.get());
 
                         output.accept(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get());
                         output.accept(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get());

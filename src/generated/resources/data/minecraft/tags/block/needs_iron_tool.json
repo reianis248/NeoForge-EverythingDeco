@@ -4,6 +4,21 @@
     "everything_deco:deepslate_tin_ore",
     "everything_deco:tin_block",
     "everything_deco:cut_tin",
-    "everything_deco:chiseled_tin"
+    "everything_deco:cut_tin_stairs",
+    "everything_deco:cut_tin_slab",
+    "everything_deco:chiseled_tin",
+    "everything_deco:tin_grate",
+    "everything_deco:tin_door",
+    "everything_deco:tin_trapdoor",
+    "everything_deco:tin_bars",
+    "everything_deco:bronze_block",
+    "everything_deco:cut_bronze",
+    "everything_deco:cut_bronze_stairs",
+    "everything_deco:cut_bronze_slab",
+    "everything_deco:chiseled_bronze",
+    "everything_deco:bronze_grate",
+    "everything_deco:bronze_door",
+    "everything_deco:bronze_trapdoor",
+    "everything_deco:bronze_bars"
   ]
 }

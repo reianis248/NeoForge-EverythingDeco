@@ -21,6 +21,7 @@ public class EDBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.NYLIUM)
                 .add(EDNaturalBlocks.BLANCHED_NYLIUM.get());
 
+
         tag(BlockTags.LOGS_THAT_BURN)
                 .add(EDWalls.SMALL_OAK_LOG.get())
                 .add(EDWalls.STRIPPED_SMALL_OAK_LOG.get())
@@ -39,6 +40,7 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.SMALL_CHERRY_LOG.get())
                 .add(EDWalls.STRIPPED_SMALL_CHERRY_LOG.get())
                 .add(EDWalls.SMALL_CACTUS.get());
+
 
         tag(BlockTags.MINEABLE_WITH_AXE)
                 .add(EDWalls.SMALL_OAK_LOG.get())
@@ -59,7 +61,33 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.STRIPPED_SMALL_CHERRY_LOG.get())
                 .add(EDWalls.SMALL_CACTUS.get());
 
+
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(EDMetalBlocks.CUT_IRON.get())
+                .add(EDMetalBlocks.CUT_IRON_STAIRS.get())
+                .add(EDMetalBlocks.CUT_IRON_SLAB.get())
+                .add(EDMetalBlocks.CHISELED_IRON.get())
+
+                .add(EDMetalBlocks.TIN_BLOCK.get())
+                .add(EDMetalBlocks.CUT_TIN.get())
+                .add(EDMetalBlocks.CUT_TIN_STAIRS.get())
+                .add(EDMetalBlocks.CUT_TIN_SLAB.get())
+                .add(EDMetalBlocks.CHISELED_TIN.get())
+                .add(EDMetalBlocks.TIN_GRATE.get())
+                .add(EDMetalBlocks.TIN_DOOR.get())
+                .add(EDMetalBlocks.TIN_TRAPDOOR.get())
+                .add(EDMetalBlocks.TIN_BARS.get())
+
+                .add(EDMetalBlocks.BRONZE_BLOCK.get())
+                .add(EDMetalBlocks.CUT_BRONZE.get())
+                .add(EDMetalBlocks.CUT_BRONZE_STAIRS.get())
+                .add(EDMetalBlocks.CUT_BRONZE_SLAB.get())
+                .add(EDMetalBlocks.CHISELED_BRONZE.get())
+                .add(EDMetalBlocks.BRONZE_GRATE.get())
+                .add(EDMetalBlocks.BRONZE_DOOR.get())
+                .add(EDMetalBlocks.BRONZE_TRAPDOOR.get())
+                .add(EDMetalBlocks.BRONZE_BARS.get())
+
                 .add(EDBuildingBlocks.BLACKSTONE_BRICKS.get())
                 .add(EDBuildingBlocks.BLACKSTONE_BRICKS_STAIRS.get())
                 .add(EDBuildingBlocks.BLACKSTONE_BRICKS_SLAB.get())
@@ -69,6 +97,16 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDBuildingBlocks.RIVERSTONE_STAIRS.get())
                 .add(EDBuildingBlocks.RIVERSTONE_SLAB.get())
                 .add(EDWalls.RIVERSTONE_WALL.get())
+
+                .add(EDBuildingBlocks.RIVERSTONE_BRICKS.get())
+                .add(EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS.get())
+                .add(EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB.get())
+                .add(EDWalls.RIVERSTONE_BRICKS_WALL.get())
+
+                .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get())
+                .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS.get())
+                .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB.get())
+                .add(EDWalls.BIG_RIVERSTONE_BRICKS_WALL.get())
 
                 .add(EDStoneBlocks.DARK_RIVERSTONE.get())
                 .add(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get())
@@ -83,15 +121,38 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDNaturalBlocks.TIN_ORE.get())
                 .add(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get());
 
-        tag(BlockTags.NEEDS_STONE_TOOL)
-                .add(EDMetalBlocks.CUT_IRON.get())
-                .add(EDMetalBlocks.CHISELED_IRON.get());
+
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(EDNaturalBlocks.TIN_ORE.get())
                 .add(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get())
+
                 .add(EDMetalBlocks.TIN_BLOCK.get())
                 .add(EDMetalBlocks.CUT_TIN.get())
-                .add(EDMetalBlocks.CHISELED_TIN.get());
+                .add(EDMetalBlocks.CUT_TIN_STAIRS.get())
+                .add(EDMetalBlocks.CUT_TIN_SLAB.get())
+                .add(EDMetalBlocks.CHISELED_TIN.get())
+                .add(EDMetalBlocks.TIN_GRATE.get())
+                .add(EDMetalBlocks.TIN_DOOR.get())
+                .add(EDMetalBlocks.TIN_TRAPDOOR.get())
+                .add(EDMetalBlocks.TIN_BARS.get())
+
+                .add(EDMetalBlocks.BRONZE_BLOCK.get())
+                .add(EDMetalBlocks.CUT_BRONZE.get())
+                .add(EDMetalBlocks.CUT_BRONZE_STAIRS.get())
+                .add(EDMetalBlocks.CUT_BRONZE_SLAB.get())
+                .add(EDMetalBlocks.CHISELED_BRONZE.get())
+                .add(EDMetalBlocks.BRONZE_GRATE.get())
+                .add(EDMetalBlocks.BRONZE_DOOR.get())
+                .add(EDMetalBlocks.BRONZE_TRAPDOOR.get())
+                .add(EDMetalBlocks.BRONZE_BARS.get());
+
+
+        tag(BlockTags.NEEDS_STONE_TOOL)
+                .add(EDMetalBlocks.CUT_IRON.get())
+                .add(EDMetalBlocks.CUT_IRON_STAIRS.get())
+                .add(EDMetalBlocks.CUT_IRON_SLAB.get())
+                .add(EDMetalBlocks.CHISELED_IRON.get());
+
 
         tag(BlockTags.WALLS)
                 .add(EDWalls.SMALL_OAK_LOG.get())

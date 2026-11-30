@@ -90,18 +90,41 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(EDMetalBlocks.CUT_TIN_STAIRS.get());
         dropSelf(EDMetalBlocks.CUT_TIN_SLAB.get());
         dropSelf(EDMetalBlocks.CHISELED_TIN.get());
+        dropSelf(EDMetalBlocks.TIN_GRATE.get());
+        dropSelf(EDMetalBlocks.TIN_DOOR.get());
+        dropSelf(EDMetalBlocks.TIN_TRAPDOOR.get());
+        dropSelf(EDMetalBlocks.TIN_BARS.get());
 
         dropSelf(EDMetalBlocks.BRONZE_BLOCK.get());
         dropSelf(EDMetalBlocks.CUT_BRONZE.get());
         dropSelf(EDMetalBlocks.CUT_BRONZE_STAIRS.get());
         dropSelf(EDMetalBlocks.CUT_BRONZE_SLAB.get());
         dropSelf(EDMetalBlocks.CHISELED_BRONZE.get());
+        dropSelf(EDMetalBlocks.BRONZE_GRATE.get());
+        dropSelf(EDMetalBlocks.BRONZE_DOOR.get());
+        dropSelf(EDMetalBlocks.BRONZE_TRAPDOOR.get());
+        dropSelf(EDMetalBlocks.BRONZE_BARS.get());
 
+
+        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICKS_STAIRS.get());
+        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICKS_SLAB.get());
+        dropSelf(EDWalls.BLACKSTONE_BRICKS_WALL.get());
 
         dropSelf(EDStoneBlocks.RIVERSTONE.get());
         dropSelf(EDBuildingBlocks.RIVERSTONE_STAIRS.get());
         dropSelf(EDBuildingBlocks.RIVERSTONE_SLAB.get());
         dropSelf(EDWalls.RIVERSTONE_WALL.get());
+
+        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS.get());
+        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB.get());
+        dropSelf(EDWalls.RIVERSTONE_BRICKS_WALL.get());
+
+        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS.get());
+        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB.get());
+        dropSelf(EDWalls.BIG_RIVERSTONE_BRICKS_WALL.get());
 
         dropSelf(EDStoneBlocks.DARK_RIVERSTONE.get());
         dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get());

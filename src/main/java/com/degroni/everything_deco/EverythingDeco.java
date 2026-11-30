@@ -39,7 +39,7 @@ public class EverythingDeco {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
-//        modEventBus.addListener(this::addCreative);
+        modEventBus.addListener(this::addCreative);
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
 
 
@@ -60,8 +60,23 @@ public class EverythingDeco {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.insertAfter(
-                    Items.DEEPSLATE_BRICKS.getDefaultInstance(),
+                    Items.POLISHED_BLACKSTONE_WALL.getDefaultInstance(),
                     EDBuildingBlocks.BLACKSTONE_BRICKS.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    Items.IRON_BLOCK.getDefaultInstance(),
+                    EDMetalBlocks.CHISELED_IRON.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDMetalBlocks.CHISELED_IRON.get().asItem().getDefaultInstance(),
+                    EDMetalBlocks.CUT_IRON_STAIRS.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDMetalBlocks.CUT_IRON_STAIRS.get().asItem().getDefaultInstance(),
+                    EDMetalBlocks.CUT_IRON_SLAB.get().asItem().getDefaultInstance(),
                     CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
             );
         }

@@ -9,9 +9,6 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class EDModItems {
     public static final DeferredRegister.Items ITEM = DeferredRegister.createItems(EverythingDeco.MOD_ID);
 
-    public static final DeferredItem<Item> BRONZE_DOOR = ITEM.register("bronze_door",
-            () -> new Item(new Item.Properties()));
-
     public static final DeferredItem<Item> WHITE_SALT = ITEM.register("white_salt",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> PINK_SALT = ITEM.register("pink_salt",
