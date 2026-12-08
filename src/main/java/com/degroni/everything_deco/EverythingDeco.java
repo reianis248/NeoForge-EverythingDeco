@@ -50,6 +50,7 @@ public class EverythingDeco {
         EDStoneBlocks.register(modEventBus);
         EDBuildingBlocks.register(modEventBus);
         EDMetalBlocks.register(modEventBus);
+        EDSandBlocks.register(modEventBus);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
@@ -60,10 +61,71 @@ public class EverythingDeco {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.insertAfter(
+                    Items.COBBLESTONE_WALL.getDefaultInstance(),
+                    EDBuildingBlocks.COBBLESTONE_BRICKS.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.COBBLESTONE_BRICKS.get().asItem().getDefaultInstance(),
+                    EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get().asItem().getDefaultInstance(),
+                    EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get().asItem().getDefaultInstance(),
+                    EDWalls.COBBLESTONE_BRICK_WALL.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+
+
+            event.insertAfter(
+                    Items.POLISHED_DEEPSLATE_WALL.getDefaultInstance(),
+                    EDBuildingBlocks.DEEPSLATE_BRICKS.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.DEEPSLATE_BRICKS.get().asItem().getDefaultInstance(),
+                    EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS.get().asItem().getDefaultInstance(),
+                    EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get().asItem().getDefaultInstance(),
+                    EDWalls.DEEPSLATE_BRICK_WALL.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+
+
+            event.insertAfter(
                     Items.POLISHED_BLACKSTONE_WALL.getDefaultInstance(),
                     EDBuildingBlocks.BLACKSTONE_BRICKS.get().asItem().getDefaultInstance(),
                     CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
             );
+            event.insertAfter(
+                    EDBuildingBlocks.BLACKSTONE_BRICKS.get().asItem().getDefaultInstance(),
+                    EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS.get().asItem().getDefaultInstance(),
+                    EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get().asItem().getDefaultInstance(),
+                    EDWalls.BLACKSTONE_BRICK_WALL.get().asItem().getDefaultInstance(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+
+
             event.insertAfter(
                     Items.IRON_BLOCK.getDefaultInstance(),
                     EDMetalBlocks.CHISELED_IRON.get().asItem().getDefaultInstance(),

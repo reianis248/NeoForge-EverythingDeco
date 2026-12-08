@@ -59,7 +59,18 @@ public class ClientEvents {
             SectionedItems.addItem(naturalBlocksSection, EDWalls.STRIPPED_SMALL_CHERRY_LOG);
             SectionedItems.addItem(naturalBlocksSection, EDWalls.SMALL_CACTUS);
 
-            /* Wall Blocks */
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.RED_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.ORANGE_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.YELLOW_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.LIME_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.GREEN_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.CYAN_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.LIGHT_BLUE_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.BLUE_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.PURPLE_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.MAGENTA_COLORFUL_SAND);
+            SectionedItems.addItem(naturalBlocksSection, EDSandBlocks.PINK_COLORFUL_SAND);
+
 
             /* Ores and Materials */
             SectionedItems.addItem(oresAndMaterialsSection, EDModItems.RAW_TIN);
@@ -83,6 +94,7 @@ public class ClientEvents {
 
             SectionedItems.addItem(oresAndMaterialsSection, EDMetalBlocks.TIN_BLOCK);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CHISELED_TIN);
+            SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.TIN_GRATE);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_TIN);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_TIN_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDMetalBlocks.CUT_TIN_SLAB);
@@ -107,22 +119,42 @@ public class ClientEvents {
             SectionedItems.addItem(buildingBlocksSection, EDWalls.RIVERSTONE_WALL);
 
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICKS);
-            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS);
-            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB);
-            SectionedItems.addItem(buildingBlocksSection, EDWalls.RIVERSTONE_BRICKS_WALL);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICK_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.RIVERSTONE_BRICK_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.RIVERSTONE_BRICK_WALL);
 
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS);
-            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS);
-            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB);
-            SectionedItems.addItem(buildingBlocksSection, EDWalls.BIG_RIVERSTONE_BRICKS_WALL);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.BIG_RIVERSTONE_BRICK_WALL);
 
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.DARK_RIVERSTONE_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.DARK_RIVERSTONE_SLAB);
             SectionedItems.addItem(buildingBlocksSection, EDWalls.DARK_RIVERSTONE_WALL);
 
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.DARK_RIVERSTONE_BRICKS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.DARK_RIVERSTONE_BRICK_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.DARK_RIVERSTONE_BRICK_WALL);
+
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL);
+
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.WETSTONE_STAIRS);
             SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.WETSTONE_SLAB);
             SectionedItems.addItem(buildingBlocksSection, EDWalls.WETSTONE_WALL);
+
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.WETSTONE_BRICKS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.WETSTONE_BRICK_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.WETSTONE_BRICK_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.WETSTONE_BRICK_WALL);
+
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_WETSTONE_BRICKS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS);
+            SectionedItems.addItem(buildingBlocksSection, EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB);
+            SectionedItems.addItem(buildingBlocksSection, EDWalls.BIG_WETSTONE_BRICK_WALL);
         });
     }
 }

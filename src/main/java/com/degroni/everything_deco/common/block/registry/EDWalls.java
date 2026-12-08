@@ -12,7 +12,6 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
-import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -163,15 +162,35 @@ public class EDWalls {
             "wetstone_wall",
             () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
 
-    public static final DeferredBlock<WallBlock> BLACKSTONE_BRICKS_WALL = registerWallBlock(
-            "blackstone_bricks_wall",
+    public static final DeferredBlock<WallBlock> COBBLESTONE_BRICK_WALL = registerWallBlock(
+            "cobblestone_brick_wall",
             () -> new WallBlock(blackstoneProperties()));
-    public static final DeferredBlock<WallBlock> RIVERSTONE_BRICKS_WALL = registerWallBlock(
-            "riverstone_bricks_wall",
+    public static final DeferredBlock<WallBlock> DEEPSLATE_BRICK_WALL = registerWallBlock(
+            "deepslate_bricks_wall",
+            () -> new WallBlock(blackstoneProperties()));
+    public static final DeferredBlock<WallBlock> BLACKSTONE_BRICK_WALL = registerWallBlock(
+            "blackstone_brick_wall",
+            () -> new WallBlock(blackstoneProperties()));
+    public static final DeferredBlock<WallBlock> RIVERSTONE_BRICK_WALL = registerWallBlock(
+            "riverstone_brick_wall",
             () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
-    public static final DeferredBlock<WallBlock> BIG_RIVERSTONE_BRICKS_WALL = registerWallBlock(
-            "big_riverstone_bricks_wall",
+    public static final DeferredBlock<WallBlock> DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
+            "dark_riverstone_brick_wall",
+            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+    public static final DeferredBlock<WallBlock> WETSTONE_BRICK_WALL = registerWallBlock(
+            "wetstone_brick_wall",
+            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+
+
+    public static final DeferredBlock<WallBlock> BIG_RIVERSTONE_BRICK_WALL = registerWallBlock(
+            "big_riverstone_brick_wall",
             () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
+    public static final DeferredBlock<WallBlock> BIG_DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
+            "big_dark_riverstone_brick_wall",
+            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+    public static final DeferredBlock<WallBlock> BIG_WETSTONE_BRICK_WALL = registerWallBlock(
+            "big_wetstone_brick_wall",
+            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
 
 //    public static final DeferredBlock<WallBlock> RIVERSTONE_WALL = registerWallBlock(
 //            "riverstone_wall",

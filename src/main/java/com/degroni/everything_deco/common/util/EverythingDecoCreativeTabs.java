@@ -50,6 +50,18 @@ public class EverythingDecoCreativeTabs {
                         output.accept(EDWalls.STRIPPED_SMALL_CHERRY_LOG.get());
                         output.accept(EDWalls.SMALL_CACTUS.get());
 
+                        output.accept(EDSandBlocks.RED_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.ORANGE_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.YELLOW_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.LIME_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.GREEN_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.CYAN_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.LIGHT_BLUE_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.BLUE_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.PURPLE_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.MAGENTA_COLORFUL_SAND.get());
+                        output.accept(EDSandBlocks.PINK_COLORFUL_SAND.get());
+
                         /* BLOCKS */
                         // IRON
                         output.accept(EDMetalBlocks.CHISELED_IRON.get());
@@ -82,22 +94,42 @@ public class EverythingDecoCreativeTabs {
                         output.accept(EDWalls.RIVERSTONE_WALL.get());
 
                         output.accept(EDBuildingBlocks.RIVERSTONE_BRICKS.get());
-                        output.accept(EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS.get());
-                        output.accept(EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB.get());
-                        output.accept(EDWalls.RIVERSTONE_BRICKS_WALL.get());
+                        output.accept(EDBuildingBlocks.RIVERSTONE_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.RIVERSTONE_BRICK_SLAB.get());
+                        output.accept(EDWalls.RIVERSTONE_BRICK_WALL.get());
 
                         output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get());
-                        output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS.get());
-                        output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB.get());
-                        output.accept(EDWalls.BIG_RIVERSTONE_BRICKS_WALL.get());
+                        output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get());
+                        output.accept(EDWalls.BIG_RIVERSTONE_BRICK_WALL.get());
 
                         output.accept(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get());
                         output.accept(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get());
                         output.accept(EDWalls.DARK_RIVERSTONE_WALL.get());
 
+                        output.accept(EDBuildingBlocks.DARK_RIVERSTONE_BRICKS.get());
+                        output.accept(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB.get());
+                        output.accept(EDWalls.DARK_RIVERSTONE_BRICK_WALL.get());
+
+                        output.accept(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS.get());
+                        output.accept(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get());
+                        output.accept(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get());
+
                         output.accept(EDBuildingBlocks.WETSTONE_STAIRS.get());
                         output.accept(EDBuildingBlocks.WETSTONE_SLAB.get());
                         output.accept(EDWalls.WETSTONE_WALL.get());
+
+                        output.accept(EDBuildingBlocks.WETSTONE_BRICKS.get());
+                        output.accept(EDBuildingBlocks.WETSTONE_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.WETSTONE_BRICK_SLAB.get());
+                        output.accept(EDWalls.WETSTONE_BRICK_WALL.get());
+
+                        output.accept(EDBuildingBlocks.BIG_WETSTONE_BRICKS.get());
+                        output.accept(EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get());
+                        output.accept(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
 
                         /* ITEMS */
                         output.accept(EDModItems.WHITE_SALT.get());

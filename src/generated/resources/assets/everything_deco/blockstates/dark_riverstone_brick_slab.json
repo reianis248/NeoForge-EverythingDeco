@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "everything_deco:block/dark_riverstone_brick_slab"
+    },
+    "type=double": {
+      "model": "everything_deco:block/dark_riverstone_bricks"
+    },
+    "type=top": {
+      "model": "everything_deco:block/dark_riverstone_brick_slab_top"
+    }
+  }
+}

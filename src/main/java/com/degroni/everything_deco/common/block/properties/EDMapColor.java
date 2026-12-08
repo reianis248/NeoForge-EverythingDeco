@@ -12,6 +12,17 @@ public class EDMapColor {
     public static final MapColor CALCITE = new MapColor(4, 13224388);
     public static final MapColor TIN = new MapColor(5, 5924966);
     public static final MapColor BRONZE = new MapColor(6, 7820083);
+    public static final MapColor RED_SAND = new MapColor(7, 14843495);
+    public static final MapColor ORANGE_SAND = new MapColor(8, 14853747);
+    public static final MapColor YELLOW_SAND = new MapColor(9, 14991223);
+    public static final MapColor LIME_SAND = new MapColor(10, 12834658);
+    public static final MapColor GREEN_SAND = new MapColor(11, 9949036);
+    public static final MapColor CYAN_SAND = new MapColor(12, 8508341);
+    public static final MapColor LIGHT_BLUE_SAND = new MapColor(13, 9619411);
+    public static final MapColor BLUE_SAND = new MapColor(14, 9544674);
+    public static final MapColor PURPLE_SAND = new MapColor(15, 13018852);
+    public static final MapColor MAGENTA_SAND = new MapColor(16, 15249367);
+    public static final MapColor PINK_SAND = new MapColor(17, 15580099);
 
 
     public final int col;

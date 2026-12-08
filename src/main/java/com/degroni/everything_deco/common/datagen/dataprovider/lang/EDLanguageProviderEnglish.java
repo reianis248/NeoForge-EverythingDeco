@@ -19,8 +19,15 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add("section.everything_deco.building_blocks", "Building Blocks");
         add("section.everything_deco.wall_blocks", "Wall Blocks");
         add("section.everything_deco.misc", "Misc");
+
+
         add(Blocks.MUD, "Dark Mud");
         add(Blocks.MUDDY_MANGROVE_ROOTS, "Dark Muddy Mangrove Roots");
+        add(Blocks.DEEPSLATE_BRICKS, "Big Deepslate Bricks");
+        add(Blocks.DEEPSLATE_BRICK_STAIRS, "Big Deepslate Brick Stairs");
+        add(Blocks.DEEPSLATE_BRICK_SLAB, "Big Deepslate Brick Slab");
+        add(Blocks.DEEPSLATE_BRICK_WALL, "Big Deepslate Brick Wall");
+
 
         add(EDNaturalBlocks.BLANCHED_NYLIUM.get(), "Blanched Nylium");
         add(EDNaturalBlocks.LIGHT_MUD.get(), "Light Mud");
@@ -29,7 +36,6 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDNaturalBlocks.TIN_ORE.get(), "Tin Ore");
         add(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get(), "Deepslate Tin Ore");
 
-        /* Walls */
         add(EDWalls.SMALL_OAK_LOG.get(), "Small Oak Log");
         add(EDWalls.STRIPPED_SMALL_OAK_LOG.get(), "Stripped Small Oak Log");
         add(EDWalls.SMALL_SPRUCE_LOG.get(), "Small Spruce Log");
@@ -47,6 +53,19 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDWalls.SMALL_CHERRY_LOG.get(), "Small Cherry Log");
         add(EDWalls.STRIPPED_SMALL_CHERRY_LOG.get(), "Stripped Small Cherry Log");
         add(EDWalls.SMALL_CACTUS.get(), "Small Cactus");
+
+        add(EDSandBlocks.RED_COLORFUL_SAND.get(), "Red Colorful Sand");
+        add(EDSandBlocks.ORANGE_COLORFUL_SAND.get(), "Orange Colorful Sand");
+        add(EDSandBlocks.YELLOW_COLORFUL_SAND.get(), "Yellow Colorful Sand");
+        add(EDSandBlocks.LIME_COLORFUL_SAND.get(), "Lime Colorful Sand");
+        add(EDSandBlocks.GREEN_COLORFUL_SAND.get(), "Green Colorful Sand");
+        add(EDSandBlocks.CYAN_COLORFUL_SAND.get(), "Cyan Colorful Sand");
+        add(EDSandBlocks.LIGHT_BLUE_COLORFUL_SAND.get(), "Light Blue Colorful Sand");
+        add(EDSandBlocks.BLUE_COLORFUL_SAND.get(), "Blue Colorful Sand");
+        add(EDSandBlocks.PURPLE_COLORFUL_SAND.get(), "Purple Colorful Sand");
+        add(EDSandBlocks.MAGENTA_COLORFUL_SAND.get(), "Magenta Colorful Sand");
+        add(EDSandBlocks.PINK_COLORFUL_SAND.get(), "Pink Colorful Sand");
+
 
         add(EDMetalBlocks.CUT_IRON.get(), "Cut Iron");
         add(EDMetalBlocks.CUT_IRON_STAIRS.get(), "Cut Iron Stairs");
@@ -71,20 +90,65 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDMetalBlocks.BRONZE_TRAPDOOR.get(), "Bronze Trapdoor");
         add(EDMetalBlocks.BRONZE_BARS.get(), "Bronze Bars");
 
+        add(EDBuildingBlocks.COBBLESTONE_BRICKS.get(), "Cobblestone Bricks");
+        add(EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get(), "Cobblestone Brick Stairs");
+        add(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get(), "Cobblestone Brick Slab");
+        add(EDWalls.COBBLESTONE_BRICK_WALL.get(), "Cobblestone Brick Wall");
+
+        add(EDBuildingBlocks.DEEPSLATE_BRICKS.get(), "Deepslate Bricks");
+        add(EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS.get(), "Deepslate Brick Stairs");
+        add(EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get(), "Deepslate Brick Slab");
+        add(EDWalls.DEEPSLATE_BRICK_WALL.get(), "Deepslate Brick Wall");
+
+        add(EDBuildingBlocks.BLACKSTONE_BRICKS.get(), "Blackstone Bricks");
+        add(EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS.get(), "Blackstone Brick Stairs");
+        add(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get(), "Blackstone Brick Slab");
+        add(EDWalls.BLACKSTONE_BRICK_WALL.get(), "Blackstone Brick Wall");
+
         add(EDStoneBlocks.RIVERSTONE.get(), "Riverstone");
         add(EDBuildingBlocks.RIVERSTONE_STAIRS.get(), "Riverstone Stairs");
         add(EDBuildingBlocks.RIVERSTONE_SLAB.get(), "Riverstone Slab");
         add(EDWalls.RIVERSTONE_WALL.get(), "Riverstone Wall");
+
+        add(EDBuildingBlocks.RIVERSTONE_BRICKS.get(), "Riverstone Bricks");
+        add(EDBuildingBlocks.RIVERSTONE_BRICK_STAIRS.get(), "Riverstone Brick Stairs");
+        add(EDBuildingBlocks.RIVERSTONE_BRICK_SLAB.get(), "Riverstone Brick Slab");
+        add(EDWalls.RIVERSTONE_BRICK_WALL.get(), "Riverstone Brick Wall");
+
+        add(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get(), "Big Riverstone Bricks");
+        add(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS.get(), "Big Riverstone Brick Stairs");
+        add(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get(), "Big Riverstone Brick Slab");
+        add(EDWalls.BIG_RIVERSTONE_BRICK_WALL.get(), "Big Riverstone Brick Wall");
 
         add(EDStoneBlocks.DARK_RIVERSTONE.get(), "Dark Riverstone");
         add(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get(), "Dark Riverstone Stairs");
         add(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get(), "Dark Riverstone Slab");
         add(EDWalls.DARK_RIVERSTONE_WALL.get(), "Dark Riverstone Wall");
 
+        add(EDBuildingBlocks.DARK_RIVERSTONE_BRICKS.get(), "Dark Riverstone Bricks");
+        add(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_STAIRS.get(), "Dark Riverstone Brick Stairs");
+        add(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB.get(), "Dark Riverstone Brick Slab");
+        add(EDWalls.DARK_RIVERSTONE_BRICK_WALL.get(), "Dark Riverstone Brick Wall");
+
+        add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS.get(), "Big Dark Riverstone Bricks");
+        add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_STAIRS.get(), "Big Dark Riverstone Brick Stairs");
+        add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get(), "Big Dark Riverstone Brick Slab");
+        add(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get(), "Big Dark Riverstone Brick Wall");
+
         add(EDStoneBlocks.WETSTONE.get(), "Wetstone");
         add(EDBuildingBlocks.WETSTONE_STAIRS.get(), "Wetstone Stairs");
         add(EDBuildingBlocks.WETSTONE_SLAB.get(), "Wetstone Slab");
         add(EDWalls.WETSTONE_WALL.get(), "Wetstone Wall");
+
+        add(EDBuildingBlocks.WETSTONE_BRICKS.get(), "Wetstone Bricks");
+        add(EDBuildingBlocks.WETSTONE_BRICK_STAIRS.get(), "Wetstone Brick Stairs");
+        add(EDBuildingBlocks.WETSTONE_BRICK_SLAB.get(), "Wetstone Brick Slab");
+        add(EDWalls.WETSTONE_BRICK_WALL.get(), "Wetstone Brick Wall");
+
+        add(EDBuildingBlocks.BIG_WETSTONE_BRICKS.get(), "Big Wetstone Bricks");
+        add(EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS.get(), "Big Wetstone Brick Stairs");
+        add(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get(), "Big Wetstone Brick Slab");
+        add(EDWalls.BIG_WETSTONE_BRICK_WALL.get(), "Big Wetstone Brick Wall");
 
         /* Items */
         add(EDModItems.WHITE_SALT.get(), "White Salt");

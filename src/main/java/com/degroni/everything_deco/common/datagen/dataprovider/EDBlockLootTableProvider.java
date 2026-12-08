@@ -60,6 +60,17 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(EDNaturalBlocks.MUD.get());
         dropSelf(EDNaturalBlocks.BLANCHED_NYLIUM.get());
 
+        dropSelf(EDSandBlocks.RED_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.ORANGE_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.YELLOW_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.LIME_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.GREEN_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.CYAN_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.LIGHT_BLUE_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.BLUE_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.PURPLE_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.MAGENTA_COLORFUL_SAND.get());
+        dropSelf(EDSandBlocks.PINK_COLORFUL_SAND.get());
 
         dropSelf(EDWalls.SMALL_OAK_LOG.get());
         dropSelf(EDWalls.STRIPPED_SMALL_OAK_LOG.get());
@@ -106,10 +117,20 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(EDMetalBlocks.BRONZE_BARS.get());
 
 
+        dropSelf(EDBuildingBlocks.COBBLESTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.COBBLESTONE_BRICK_WALL.get());
+
+        dropSelf(EDBuildingBlocks.DEEPSLATE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get());
+        dropSelf(EDWalls.DEEPSLATE_BRICK_WALL.get());
+
         dropSelf(EDBuildingBlocks.BLACKSTONE_BRICKS.get());
-        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICKS_STAIRS.get());
-        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICKS_SLAB.get());
-        dropSelf(EDWalls.BLACKSTONE_BRICKS_WALL.get());
+        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.BLACKSTONE_BRICK_WALL.get());
 
         dropSelf(EDStoneBlocks.RIVERSTONE.get());
         dropSelf(EDBuildingBlocks.RIVERSTONE_STAIRS.get());
@@ -117,24 +138,44 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(EDWalls.RIVERSTONE_WALL.get());
 
         dropSelf(EDBuildingBlocks.RIVERSTONE_BRICKS.get());
-        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS.get());
-        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB.get());
-        dropSelf(EDWalls.RIVERSTONE_BRICKS_WALL.get());
+        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.RIVERSTONE_BRICK_WALL.get());
 
         dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get());
-        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS.get());
-        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB.get());
-        dropSelf(EDWalls.BIG_RIVERSTONE_BRICKS_WALL.get());
+        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.BIG_RIVERSTONE_BRICK_WALL.get());
 
         dropSelf(EDStoneBlocks.DARK_RIVERSTONE.get());
         dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get());
         dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get());
         dropSelf(EDWalls.DARK_RIVERSTONE_WALL.get());
 
+        dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.DARK_RIVERSTONE_BRICK_WALL.get());
+
+        dropSelf(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get());
+
         dropSelf(EDStoneBlocks.WETSTONE.get());
         dropSelf(EDBuildingBlocks.WETSTONE_STAIRS.get());
         dropSelf(EDBuildingBlocks.WETSTONE_SLAB.get());
         dropSelf(EDWalls.WETSTONE_WALL.get());
+
+        dropSelf(EDBuildingBlocks.WETSTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.WETSTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.WETSTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.WETSTONE_BRICK_WALL.get());
+
+        dropSelf(EDBuildingBlocks.BIG_WETSTONE_BRICKS.get());
+        dropSelf(EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS.get());
+        dropSelf(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get());
+        dropSelf(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
     }
 
     @Override
@@ -144,9 +185,9 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
                 EDWalls.WALL,
                 EDStoneBlocks.STONE,
                 EDBuildingBlocks.BUILDINGBLOCK,
-                EDMetalBlocks.METALBLOCK
-                )
-                .flatMap(deferredRegister -> deferredRegister.getEntries().stream())
+                EDMetalBlocks.METALBLOCK,
+                EDSandBlocks.SANDBLOCK
+                ).flatMap(deferredRegister -> deferredRegister.getEntries().stream())
                 .map(Holder::value)
                 .toList();
     }

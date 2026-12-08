@@ -6,7 +6,6 @@ import com.degroni.everything_deco.common.item.EDModItems;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -44,14 +43,21 @@ public class EDItemModelProvider extends ItemModelProvider {
         vanillaTextureWallItem(EDWalls.STRIPPED_SMALL_MANGROVE_LOG, Blocks.STRIPPED_MANGROVE_LOG);
         vanillaTextureWallItem(EDWalls.STRIPPED_SMALL_CHERRY_LOG, Blocks.STRIPPED_CHERRY_LOG);
 
-        wallItem(EDWalls.BLACKSTONE_BRICKS_WALL, EDBuildingBlocks.BLACKSTONE_BRICKS);
-        wallItem(EDWalls.BLACKSTONE_BRICKS_WALL, EDBuildingBlocks.BLACKSTONE_BRICKS);
-        wallItem(EDWalls.RIVERSTONE_BRICKS_WALL, EDBuildingBlocks.RIVERSTONE_BRICKS);
-        wallItem(EDWalls.BIG_RIVERSTONE_BRICKS_WALL, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS);
 
         wallItem(EDWalls.RIVERSTONE_WALL, EDStoneBlocks.RIVERSTONE);
         wallItem(EDWalls.DARK_RIVERSTONE_WALL, EDStoneBlocks.DARK_RIVERSTONE);
         wallItem(EDWalls.WETSTONE_WALL, EDStoneBlocks.WETSTONE);
+
+        wallItem(EDWalls.COBBLESTONE_BRICK_WALL, EDBuildingBlocks.COBBLESTONE_BRICKS);
+        wallItem(EDWalls.DEEPSLATE_BRICK_WALL, EDBuildingBlocks.DEEPSLATE_BRICKS);
+        wallItem(EDWalls.BLACKSTONE_BRICK_WALL, EDBuildingBlocks.BLACKSTONE_BRICKS);
+        wallItem(EDWalls.RIVERSTONE_BRICK_WALL, EDBuildingBlocks.RIVERSTONE_BRICKS);
+        wallItem(EDWalls.DARK_RIVERSTONE_BRICK_WALL, EDBuildingBlocks.DARK_RIVERSTONE_BRICKS);
+        wallItem(EDWalls.WETSTONE_BRICK_WALL, EDBuildingBlocks.WETSTONE_BRICKS);
+
+        wallItem(EDWalls.BIG_RIVERSTONE_BRICK_WALL, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS);
+        wallItem(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL, EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS);
+        wallItem(EDWalls.BIG_WETSTONE_BRICK_WALL, EDBuildingBlocks.BIG_WETSTONE_BRICKS);
 
         basicItem(EDMetalBlocks.BRONZE_DOOR.asItem());
         basicBlockItem(EDMetalBlocks.BRONZE_BARS.asItem());

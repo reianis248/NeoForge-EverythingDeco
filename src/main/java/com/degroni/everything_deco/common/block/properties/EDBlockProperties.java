@@ -30,6 +30,12 @@ public class EDBlockProperties {
                 .randomTicks();
     }
 
+    public static BlockBehaviour.Properties sandProperties() {
+        return BlockBehaviour.Properties.of()
+                .sound(SoundType.SAND)
+                .instrument(NoteBlockInstrument.SNARE)
+                .strength(0.5F);
+    }
     public static BlockBehaviour.Properties stoneProperties() {
         return BlockBehaviour.Properties.of()
                 .mapColor(MapColor.STONE)
@@ -37,6 +43,14 @@ public class EDBlockProperties {
                 .instrument(NoteBlockInstrument.BASEDRUM)
                 .requiresCorrectToolForDrops()
                 .strength(1.5F, 6.0F);
+        }
+    public static BlockBehaviour.Properties deepslateProperties() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(MapColor.DEEPSLATE)
+                .sound(SoundType.DEEPSLATE)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(3.0F, 6.0F);
     }
     public static BlockBehaviour.Properties blackstoneProperties() {
         return BlockBehaviour.Properties.of()

@@ -62,6 +62,20 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.SMALL_CACTUS.get());
 
 
+        tag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .add(EDSandBlocks.RED_COLORFUL_SAND.get())
+                .add(EDSandBlocks.ORANGE_COLORFUL_SAND.get())
+                .add(EDSandBlocks.YELLOW_COLORFUL_SAND.get())
+                .add(EDSandBlocks.LIME_COLORFUL_SAND.get())
+                .add(EDSandBlocks.GREEN_COLORFUL_SAND.get())
+                .add(EDSandBlocks.CYAN_COLORFUL_SAND.get())
+                .add(EDSandBlocks.LIGHT_BLUE_COLORFUL_SAND.get())
+                .add(EDSandBlocks.BLUE_COLORFUL_SAND.get())
+                .add(EDSandBlocks.PURPLE_COLORFUL_SAND.get())
+                .add(EDSandBlocks.MAGENTA_COLORFUL_SAND.get())
+                .add(EDSandBlocks.PINK_COLORFUL_SAND.get());
+
+
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(EDMetalBlocks.CUT_IRON.get())
                 .add(EDMetalBlocks.CUT_IRON_STAIRS.get())
@@ -88,10 +102,20 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDMetalBlocks.BRONZE_TRAPDOOR.get())
                 .add(EDMetalBlocks.BRONZE_BARS.get())
 
+                .add(EDBuildingBlocks.COBBLESTONE_BRICKS.get())
+                .add(EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get())
+                .add(EDWalls.COBBLESTONE_BRICK_WALL.get())
+
+                .add(EDBuildingBlocks.DEEPSLATE_BRICKS.get())
+                .add(EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get())
+                .add(EDWalls.DEEPSLATE_BRICK_WALL.get())
+
                 .add(EDBuildingBlocks.BLACKSTONE_BRICKS.get())
-                .add(EDBuildingBlocks.BLACKSTONE_BRICKS_STAIRS.get())
-                .add(EDBuildingBlocks.BLACKSTONE_BRICKS_SLAB.get())
-                .add(EDWalls.BLACKSTONE_BRICKS_WALL.get())
+                .add(EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get())
+                .add(EDWalls.BLACKSTONE_BRICK_WALL.get())
 
                 .add(EDStoneBlocks.RIVERSTONE.get())
                 .add(EDBuildingBlocks.RIVERSTONE_STAIRS.get())
@@ -99,24 +123,44 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.RIVERSTONE_WALL.get())
 
                 .add(EDBuildingBlocks.RIVERSTONE_BRICKS.get())
-                .add(EDBuildingBlocks.RIVERSTONE_BRICKS_STAIRS.get())
-                .add(EDBuildingBlocks.RIVERSTONE_BRICKS_SLAB.get())
-                .add(EDWalls.RIVERSTONE_BRICKS_WALL.get())
+                .add(EDBuildingBlocks.RIVERSTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.RIVERSTONE_BRICK_SLAB.get())
+                .add(EDWalls.RIVERSTONE_BRICK_WALL.get())
 
                 .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get())
-                .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_STAIRS.get())
-                .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS_SLAB.get())
-                .add(EDWalls.BIG_RIVERSTONE_BRICKS_WALL.get())
+                .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get())
+                .add(EDWalls.BIG_RIVERSTONE_BRICK_WALL.get())
 
                 .add(EDStoneBlocks.DARK_RIVERSTONE.get())
                 .add(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get())
                 .add(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get())
                 .add(EDWalls.DARK_RIVERSTONE_WALL.get())
 
+                .add(EDBuildingBlocks.DARK_RIVERSTONE_BRICKS.get())
+                .add(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB.get())
+                .add(EDWalls.DARK_RIVERSTONE_BRICK_WALL.get())
+
+                .add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS.get())
+                .add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get())
+                .add(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get())
+
                 .add(EDStoneBlocks.WETSTONE.get())
                 .add(EDBuildingBlocks.WETSTONE_STAIRS.get())
                 .add(EDBuildingBlocks.WETSTONE_SLAB.get())
                 .add(EDWalls.WETSTONE_WALL.get())
+
+                .add(EDBuildingBlocks.WETSTONE_BRICKS.get())
+                .add(EDBuildingBlocks.WETSTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.WETSTONE_BRICK_SLAB.get())
+                .add(EDWalls.WETSTONE_BRICK_WALL.get())
+
+                .add(EDBuildingBlocks.BIG_WETSTONE_BRICKS.get())
+                .add(EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get())
+                .add(EDWalls.BIG_WETSTONE_BRICK_WALL.get())
 
                 .add(EDNaturalBlocks.TIN_ORE.get())
                 .add(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get());
@@ -172,9 +216,13 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.SMALL_CHERRY_LOG.get())
                 .add(EDWalls.STRIPPED_SMALL_CHERRY_LOG.get())
                 .add(EDWalls.SMALL_CACTUS.get())
-                .add(EDWalls.BLACKSTONE_BRICKS_WALL.get())
+                .add(EDWalls.BLACKSTONE_BRICK_WALL.get())
                 .add(EDWalls.RIVERSTONE_WALL.get())
                 .add(EDWalls.DARK_RIVERSTONE_WALL.get())
-                .add(EDWalls.WETSTONE_WALL.get());
+                .add(EDWalls.DARK_RIVERSTONE_BRICK_WALL.get())
+                .add(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get())
+                .add(EDWalls.WETSTONE_WALL.get())
+                .add(EDWalls.WETSTONE_BRICK_WALL.get())
+                .add(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
     }
 }
