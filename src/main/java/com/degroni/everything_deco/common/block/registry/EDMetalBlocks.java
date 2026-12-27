@@ -1,20 +1,24 @@
 package com.degroni.everything_deco.common.block.registry;
 
+import com.boundedteam.cogwork.common.properties.type.CogworkBlockSetType;
 import com.degroni.everything_deco.EverythingDeco;
-import com.degroni.everything_deco.common.block.helper.EDBlockSetType;
-import com.degroni.everything_deco.common.block.helper.EDDoorBlock;
-import com.degroni.everything_deco.common.block.helper.EDTrapDoorBlock;
+import com.boundedteam.cogwork.common.properties.holder.CogworkDoorBlock;
+import com.boundedteam.cogwork.common.properties.holder.CogworkTrapDoorBlock;
+import com.boundedteam.cogwork.common.properties.holder.CogworkMapColor;
 import com.degroni.everything_deco.common.item.EDModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
-import static com.degroni.everything_deco.common.block.properties.EDBlockProperties.*;
+import static com.boundedteam.cogwork.common.properties.CogworkBlockProperties.*;
 
 public class EDMetalBlocks {
     public static final DeferredRegister.Blocks METALBLOCK = DeferredRegister.createBlocks(EverythingDeco.MOD_ID);
@@ -52,14 +56,13 @@ public class EDMetalBlocks {
             "tin_grate",
             () -> new Block(tinProperties()
                     .noOcclusion()));
-    public static final DeferredBlock<EDDoorBlock> TIN_DOOR = registerMetalBlock(
+    public static final DeferredBlock<CogworkDoorBlock> TIN_DOOR = registerMetalBlock(
             "tin_door",
-            () -> new EDDoorBlock(EDBlockSetType.TIN, tinProperties()
+            () -> new CogworkDoorBlock(CogworkBlockSetType.TIN, tinProperties()
                     .noOcclusion()));
-    public static final DeferredBlock<EDTrapDoorBlock> TIN_TRAPDOOR = registerMetalBlock(
+    public static final DeferredBlock<CogworkTrapDoorBlock> TIN_TRAPDOOR = registerMetalBlock(
             "tin_trapdoor",
-            () -> new EDTrapDoorBlock(EDBlockSetType.TIN, tinProperties()
-                    .noOcclusion()));
+            () -> new CogworkTrapDoorBlock(CogworkBlockSetType.TIN, tinProperties().noOcclusion()));
     public static final DeferredBlock<IronBarsBlock> TIN_BARS = registerMetalBlock(
             "tin_bars",
             () -> new IronBarsBlock(tinProperties()
@@ -85,13 +88,13 @@ public class EDMetalBlocks {
             "bronze_grate",
             () -> new Block(bronzeProperties()
                     .noOcclusion()));
-    public static final DeferredBlock<EDDoorBlock> BRONZE_DOOR = registerMetalBlock(
+    public static final DeferredBlock<CogworkDoorBlock> BRONZE_DOOR = registerMetalBlock(
             "bronze_door",
-            () -> new EDDoorBlock(EDBlockSetType.BRONZE, bronzeProperties()
+            () -> new CogworkDoorBlock(CogworkBlockSetType.BRONZE, bronzeProperties()
                     .noOcclusion()));
-    public static final DeferredBlock<EDTrapDoorBlock> BRONZE_TRAPDOOR = registerMetalBlock(
+    public static final DeferredBlock<CogworkTrapDoorBlock> BRONZE_TRAPDOOR = registerMetalBlock(
             "bronze_trapdoor",
-            () -> new EDTrapDoorBlock(EDBlockSetType.BRONZE, bronzeProperties()
+            () -> new CogworkTrapDoorBlock(CogworkBlockSetType.BRONZE, bronzeProperties()
                     .noOcclusion()));
     public static final DeferredBlock<IronBarsBlock> BRONZE_BARS = registerMetalBlock(
             "bronze_bars",

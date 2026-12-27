@@ -32,6 +32,9 @@ repositories {
         name = "Jitpack"
         url 'https://jitpack.io'
     }
+    flatDir {
+        dir 'libs'
+    }
 }
 
 base {
@@ -124,6 +127,7 @@ configurations {
 
 dependencies {
     implementation "com.github.Roboter007.ModernTabs:ModernTabs-neoforge:${project.moderntabs_version}"
+    implementation 'com.boundedteam.cogwork:cogwork:0.1+beta.2'
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

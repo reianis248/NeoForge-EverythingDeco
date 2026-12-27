@@ -5,6 +5,7 @@ import it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 
 import java.util.Map;
 import java.util.stream.Stream;
@@ -76,11 +77,18 @@ public record EDBlockSetType(String name, boolean canOpenByHand, boolean canOpen
         **/
     }
 
+    public BlockSetType toBlockSetType() {
+        return switch (this.name) {
+            case "bronze", "tin" -> BlockSetType.COPPER;
+            default -> BlockSetType.IRON;
+        };
+    }
+
     public static enum PressurePlateSensitivity {
         EVERYTHING,
         MOBS;
-
         private PressurePlateSensitivity() {
         }
+
     }
 }

@@ -40,6 +40,6 @@ public class DataGenerators {
         generator.addProvider(event.includeClient(), new EDItemModelProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new EDBlockStateProvider(packOutput, existingFileHelper));
 
-//        generator.addProvider(event.includeServer(), new EDDatapackProvider(packOutput, lookupProvider));
+        generator.addProvider(event.includeServer(), new EDDatapackProvider(packOutput, lookupProvider));
     }
 }

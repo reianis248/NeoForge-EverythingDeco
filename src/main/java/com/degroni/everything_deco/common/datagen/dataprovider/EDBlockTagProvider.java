@@ -2,9 +2,11 @@ package com.degroni.everything_deco.common.datagen.dataprovider;
 
 import com.degroni.everything_deco.EverythingDeco;
 import com.degroni.everything_deco.common.block.registry.*;
+import com.degroni.everything_deco.common.util.EDTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import org.jetbrains.annotations.Nullable;
@@ -224,5 +226,12 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.WETSTONE_WALL.get())
                 .add(EDWalls.WETSTONE_BRICK_WALL.get())
                 .add(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
+
+        tag(EDTags.Blocks.RIVER_REPLACEABLES)
+                .addTag(BlockTags.BASE_STONE_OVERWORLD)
+                .addTag(BlockTags.DIRT)
+                .addTag(BlockTags.SAND)
+                .add(Blocks.GRAVEL)
+                .add(Blocks.CLAY);
     }
 }

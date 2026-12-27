@@ -51,9 +51,9 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
 //                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT))));
 
         add(EDNaturalBlocks.TIN_ORE.get(),
-                block -> createMultipleOreDrops(EDNaturalBlocks.TIN_ORE.get(), EDModItems.RAW_TIN.get(), 1, 1));
+                block -> createMultipleOreDrops(EDNaturalBlocks.TIN_ORE.get(), EDModItems.RAW_TIN.get(), 2, 3));
         add(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get(),
-                block -> createMultipleOreDrops(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get(), EDModItems.RAW_TIN.get(), 2, 2));
+                block -> createMultipleOreDrops(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get(), EDModItems.RAW_TIN.get(), 2, 4));
 
 
         dropSelf(EDNaturalBlocks.LIGHT_MUD.get());
@@ -93,88 +93,105 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf(EDMetalBlocks.CUT_IRON.get());
         dropSelf(EDMetalBlocks.CUT_IRON_STAIRS.get());
-        dropSelf(EDMetalBlocks.CUT_IRON_SLAB.get());
+        add(EDMetalBlocks.CUT_IRON_SLAB.get(),
+                block -> createSlabItemTable(EDMetalBlocks.CUT_IRON_SLAB.get()));
         dropSelf(EDMetalBlocks.CHISELED_IRON.get());
 
         dropSelf(EDMetalBlocks.TIN_BLOCK.get());
         dropSelf(EDMetalBlocks.CUT_TIN.get());
         dropSelf(EDMetalBlocks.CUT_TIN_STAIRS.get());
-        dropSelf(EDMetalBlocks.CUT_TIN_SLAB.get());
+        add(EDMetalBlocks.CUT_TIN_SLAB.get(),
+                block -> createSlabItemTable(EDMetalBlocks.CUT_TIN_SLAB.get()));
         dropSelf(EDMetalBlocks.CHISELED_TIN.get());
         dropSelf(EDMetalBlocks.TIN_GRATE.get());
-        dropSelf(EDMetalBlocks.TIN_DOOR.get());
+        add(EDMetalBlocks.TIN_DOOR.get(),
+                block -> createDoorTable(EDMetalBlocks.TIN_DOOR.get()));
         dropSelf(EDMetalBlocks.TIN_TRAPDOOR.get());
         dropSelf(EDMetalBlocks.TIN_BARS.get());
 
         dropSelf(EDMetalBlocks.BRONZE_BLOCK.get());
         dropSelf(EDMetalBlocks.CUT_BRONZE.get());
         dropSelf(EDMetalBlocks.CUT_BRONZE_STAIRS.get());
-        dropSelf(EDMetalBlocks.CUT_BRONZE_SLAB.get());
+        add(EDMetalBlocks.CUT_BRONZE_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get()));
         dropSelf(EDMetalBlocks.CHISELED_BRONZE.get());
         dropSelf(EDMetalBlocks.BRONZE_GRATE.get());
-        dropSelf(EDMetalBlocks.BRONZE_DOOR.get());
+        add(EDMetalBlocks.BRONZE_DOOR.get(),
+                block -> createDoorTable(EDMetalBlocks.BRONZE_DOOR.get()));
         dropSelf(EDMetalBlocks.BRONZE_TRAPDOOR.get());
         dropSelf(EDMetalBlocks.BRONZE_BARS.get());
 
 
         dropSelf(EDBuildingBlocks.COBBLESTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.COBBLESTONE_BRICK_WALL.get());
 
         dropSelf(EDBuildingBlocks.DEEPSLATE_BRICKS.get());
         dropSelf(EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.DEEPSLATE_BRICK_SLAB.get()));
         dropSelf(EDWalls.DEEPSLATE_BRICK_WALL.get());
 
         dropSelf(EDBuildingBlocks.BLACKSTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.BLACKSTONE_BRICK_WALL.get());
 
         dropSelf(EDStoneBlocks.RIVERSTONE.get());
         dropSelf(EDBuildingBlocks.RIVERSTONE_STAIRS.get());
-        dropSelf(EDBuildingBlocks.RIVERSTONE_SLAB.get());
+        add(EDBuildingBlocks.RIVERSTONE_SLAB.get(),
+        block -> createSlabItemTable(EDBuildingBlocks.RIVERSTONE_SLAB.get()));
         dropSelf(EDWalls.RIVERSTONE_WALL.get());
 
         dropSelf(EDBuildingBlocks.RIVERSTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.RIVERSTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.RIVERSTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.RIVERSTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.RIVERSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.RIVERSTONE_BRICK_WALL.get());
 
         dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.BIG_RIVERSTONE_BRICK_WALL.get());
 
         dropSelf(EDStoneBlocks.DARK_RIVERSTONE.get());
         dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get());
-        dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get());
+        add(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get()));
         dropSelf(EDWalls.DARK_RIVERSTONE_WALL.get());
 
         dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.DARK_RIVERSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.DARK_RIVERSTONE_BRICK_WALL.get());
 
         dropSelf(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get());
 
         dropSelf(EDStoneBlocks.WETSTONE.get());
         dropSelf(EDBuildingBlocks.WETSTONE_STAIRS.get());
-        dropSelf(EDBuildingBlocks.WETSTONE_SLAB.get());
+        add(EDBuildingBlocks.WETSTONE_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.WETSTONE_SLAB.get()));
         dropSelf(EDWalls.WETSTONE_WALL.get());
 
         dropSelf(EDBuildingBlocks.WETSTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.WETSTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.WETSTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.WETSTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.WETSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.WETSTONE_BRICK_WALL.get());
 
         dropSelf(EDBuildingBlocks.BIG_WETSTONE_BRICKS.get());
         dropSelf(EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS.get());
-        dropSelf(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get());
+        add(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
     }
 

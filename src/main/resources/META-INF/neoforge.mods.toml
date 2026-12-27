@@ -36,7 +36,7 @@ displayName="${mod_name}" #mandatory
 #displayURL="https://change.me.to.your.mods.homepage.example.invalid/" #optional
 
 # A file name (in the root of the mod JAR) containing a logo for display
-#logoFile="examplemod.png" #optional
+logoFile="ed_logo.png" #optional
 
 # A text field displayed in the mod UI
 #credits="" #optional
@@ -87,11 +87,18 @@ Example mod description.
     side="BOTH"
 
 [[dependencies.${mod_id}]]
-modId = "moderntabs"
-type = "required"
-versionRange = "[1.6.2,)"
-ordering = "AFTER"
-side = "BOTH"
+    modId = "moderntabs"
+    type = "required"
+    versionRange = "[1.6.2,)"
+    ordering = "AFTER"
+    side = "BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "cogwork"
+    type = "required"
+    versionRange = "[0.1+beta.2,)"
+    ordering = "AFTER"
+    side = "BOTH"
 
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares
 # that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't

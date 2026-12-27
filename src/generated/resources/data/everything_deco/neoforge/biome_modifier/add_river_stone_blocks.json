@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_river",
+  "features": "everything_deco:river_stones_placed",
+  "step": "underground_ores"
+}

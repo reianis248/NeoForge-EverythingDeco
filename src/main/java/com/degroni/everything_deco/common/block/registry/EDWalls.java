@@ -1,8 +1,8 @@
 package com.degroni.everything_deco.common.block.registry;
 
+import com.boundedteam.cogwork.common.properties.holder.CogworkMapColor;
+import com.boundedteam.cogwork.common.properties.holder.CogworkWallBlock;
 import com.degroni.everything_deco.EverythingDeco;
-import com.degroni.everything_deco.common.block.helper.EDWallBlock;
-import com.degroni.everything_deco.common.block.properties.EDMapColor;
 import com.degroni.everything_deco.common.item.EDModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -18,127 +18,127 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
-import static com.degroni.everything_deco.common.block.properties.EDBlockProperties.blackstoneProperties;
-import static com.degroni.everything_deco.common.block.properties.EDBlockProperties.calciteStoneProperties;
+import static com.boundedteam.cogwork.common.properties.CogworkBlockProperties.*;
+
 
 public class EDWalls {
     public static final DeferredRegister.Blocks WALL = DeferredRegister.createBlocks(EverythingDeco.MOD_ID);
 
     /* Walls */
-    public static final DeferredBlock<EDWallBlock> SMALL_OAK_LOG = registerWallBlock("small_oak_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_OAK_LOG = registerWallBlock("small_oak_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.OAK_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_OAK_LOG = registerWallBlock("stripped_small_oak_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_OAK_LOG = registerWallBlock("stripped_small_oak_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_OAK_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
 
-    public static final DeferredBlock<EDWallBlock> SMALL_SPRUCE_LOG = registerWallBlock("small_spruce_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_SPRUCE_LOG = registerWallBlock("small_spruce_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.SPRUCE_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_SPRUCE_LOG = registerWallBlock("stripped_small_spruce_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_SPRUCE_LOG = registerWallBlock("stripped_small_spruce_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_SPRUCE_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
 
-    public static final DeferredBlock<EDWallBlock> SMALL_BIRCH_LOG = registerWallBlock("small_birch_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_BIRCH_LOG = registerWallBlock("small_birch_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.BIRCH_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_BIRCH_LOG = registerWallBlock("stripped_small_birch_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_BIRCH_LOG = registerWallBlock("stripped_small_birch_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_BIRCH_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
 
-    public static final DeferredBlock<EDWallBlock> SMALL_JUNGLE_LOG = registerWallBlock("small_jungle_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_JUNGLE_LOG = registerWallBlock("small_jungle_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.JUNGLE_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_JUNGLE_LOG = registerWallBlock("stripped_small_jungle_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_JUNGLE_LOG = registerWallBlock("stripped_small_jungle_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_JUNGLE_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
 
-    public static final DeferredBlock<EDWallBlock> SMALL_ACACIA_LOG = registerWallBlock("small_acacia_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_ACACIA_LOG = registerWallBlock("small_acacia_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.ACACIA_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_ACACIA_LOG = registerWallBlock("stripped_small_acacia_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_ACACIA_LOG = registerWallBlock("stripped_small_acacia_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_ACACIA_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
 
-    public static final DeferredBlock<EDWallBlock> SMALL_DARK_OAK_LOG = registerWallBlock("small_dark_oak_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_DARK_OAK_LOG = registerWallBlock("small_dark_oak_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.DARK_OAK_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_DARK_OAK_LOG = registerWallBlock("stripped_small_dark_oak_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_DARK_OAK_LOG = registerWallBlock("stripped_small_dark_oak_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_DARK_OAK_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
 
-    public static final DeferredBlock<EDWallBlock> SMALL_MANGROVE_LOG = registerWallBlock("small_mangrove_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_MANGROVE_LOG = registerWallBlock("small_mangrove_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.MANGROVE_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_MANGROVE_LOG = registerWallBlock("stripped_small_mangrove_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_MANGROVE_LOG = registerWallBlock("stripped_small_mangrove_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_MANGROVE_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
 
-    public static final DeferredBlock<EDWallBlock> SMALL_CHERRY_LOG = registerWallBlock("small_cherry_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> SMALL_CHERRY_LOG = registerWallBlock("small_cherry_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.CHERRY_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
                     .ignitedByLava()));
-    public static final DeferredBlock<EDWallBlock> STRIPPED_SMALL_CHERRY_LOG = registerWallBlock("stripped_small_cherry_log",
-            () -> new EDWallBlock(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<CogworkWallBlock> STRIPPED_SMALL_CHERRY_LOG = registerWallBlock("stripped_small_cherry_log",
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()
                     .mapColor(Blocks.STRIPPED_CHERRY_LOG.defaultMapColor())
                     .instrument(NoteBlockInstrument.BASS)
                     .strength(2.0F)
@@ -154,13 +154,13 @@ public class EDWalls {
 
     public static final DeferredBlock<WallBlock> RIVERSTONE_WALL = registerWallBlock(
             "riverstone_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
     public static final DeferredBlock<WallBlock> DARK_RIVERSTONE_WALL = registerWallBlock(
             "dark_riverstone_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
     public static final DeferredBlock<WallBlock> WETSTONE_WALL = registerWallBlock(
             "wetstone_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
 
     public static final DeferredBlock<WallBlock> COBBLESTONE_BRICK_WALL = registerWallBlock(
             "cobblestone_brick_wall",
@@ -173,24 +173,24 @@ public class EDWalls {
             () -> new WallBlock(blackstoneProperties()));
     public static final DeferredBlock<WallBlock> RIVERSTONE_BRICK_WALL = registerWallBlock(
             "riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
     public static final DeferredBlock<WallBlock> DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
             "dark_riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
     public static final DeferredBlock<WallBlock> WETSTONE_BRICK_WALL = registerWallBlock(
             "wetstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
 
 
     public static final DeferredBlock<WallBlock> BIG_RIVERSTONE_BRICK_WALL = registerWallBlock(
             "big_riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.RIVERSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
     public static final DeferredBlock<WallBlock> BIG_DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
             "big_dark_riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
     public static final DeferredBlock<WallBlock> BIG_WETSTONE_BRICK_WALL = registerWallBlock(
             "big_wetstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
 
 //    public static final DeferredBlock<WallBlock> RIVERSTONE_WALL = registerWallBlock(
 //            "riverstone_wall",

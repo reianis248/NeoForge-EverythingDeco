@@ -1,9 +1,9 @@
 package com.degroni.everything_deco.common.datagen.dataprovider;
 
 import com.degroni.everything_deco.EverythingDeco;
-import com.degroni.everything_deco.common.block.helper.EDDoorBlock;
-import com.degroni.everything_deco.common.block.helper.EDTrapDoorBlock;
-import com.degroni.everything_deco.common.block.helper.EDWallBlock;
+import com.boundedteam.cogwork.common.properties.holder.CogworkDoorBlock;
+import com.boundedteam.cogwork.common.properties.holder.CogworkTrapDoorBlock;
+import com.boundedteam.cogwork.common.properties.holder.CogworkWallBlock;
 import com.degroni.everything_deco.common.block.registry.*;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -219,7 +219,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         itemModels().withExistingParent(deferredBlock.getId().getPath(), modLoc("block/" + deferredBlock.getId().getPath() + appendix));
     }
 
-    public void customWallBlock(EDWallBlock block, ResourceLocation texture) {
+    public void customWallBlock(CogworkWallBlock block, ResourceLocation texture) {
         String name = BuiltInRegistries.BLOCK.getKey(block).getPath();
 
         ModelFile post = models().wallPost(name + "_post", texture);
@@ -264,40 +264,40 @@ public class EDBlockStateProvider extends BlockStateProvider {
 
 
     /* New Wall Block */
-    public void newWallBlock(EDWallBlock block, ResourceLocation texture) {
+    public void newWallBlock(CogworkWallBlock block, ResourceLocation texture) {
         this.newWallBlockInternal(block, this.key(block).toString(), texture);
     }
 
-    public void newWallBlock(EDWallBlock block, String name, ResourceLocation texture) {
+    public void newWallBlock(CogworkWallBlock block, String name, ResourceLocation texture) {
         this.newWallBlockInternal(block, name + "_wall", texture);
     }
 
-    public void newWallBlockWithRenderType(EDWallBlock block, ResourceLocation texture, String renderType) {
+    public void newWallBlockWithRenderType(CogworkWallBlock block, ResourceLocation texture, String renderType) {
         this.newWallBlockInternalWithRenderType(block, this.key(block).toString(), texture, ResourceLocation.tryParse(renderType));
     }
 
-    public void newWallBlockWithRenderType(EDWallBlock block, String name, ResourceLocation texture, String renderType) {
+    public void newWallBlockWithRenderType(CogworkWallBlock block, String name, ResourceLocation texture, String renderType) {
         this.newWallBlockInternalWithRenderType(block, name + "_wall", texture, ResourceLocation.tryParse(renderType));
     }
 
-    public void newWallBlockWithRenderType(EDWallBlock block, ResourceLocation texture, ResourceLocation renderType) {
+    public void newWallBlockWithRenderType(CogworkWallBlock block, ResourceLocation texture, ResourceLocation renderType) {
         this.newWallBlockInternalWithRenderType(block, this.key(block).toString(), texture, renderType);
     }
 
-    public void newWallBlockWithRenderType(EDWallBlock block, String name, ResourceLocation texture, ResourceLocation renderType) {
+    public void newWallBlockWithRenderType(CogworkWallBlock block, String name, ResourceLocation texture, ResourceLocation renderType) {
         this.newWallBlockInternalWithRenderType(block, name + "_wall", texture, renderType);
     }
 
-    private void newWallBlockInternal(EDWallBlock block, String baseName, ResourceLocation texture) {
+    private void newWallBlockInternal(CogworkWallBlock block, String baseName, ResourceLocation texture) {
         this.newWallBlock(block, this.models().wallPost(baseName + "_post", texture), this.models().wallSide(baseName + "_side", texture), this.models().wallSideTall(baseName + "_side_tall", texture));
     }
 
-    private void newWallBlockInternalWithRenderType(EDWallBlock block, String baseName, ResourceLocation texture, ResourceLocation renderType) {
+    private void newWallBlockInternalWithRenderType(CogworkWallBlock block, String baseName, ResourceLocation texture, ResourceLocation renderType) {
         this.newWallBlock(block, ((BlockModelBuilder)this.models().wallPost(baseName + "_post", texture)).renderType(renderType), ((BlockModelBuilder)this.models().wallSide(baseName + "_side", texture)).renderType(renderType), ((BlockModelBuilder)this.models().wallSideTall(baseName + "_side_tall", texture)).renderType(renderType));
     }
 
-    public void newWallBlock(EDWallBlock block, ModelFile post, ModelFile side, ModelFile sideTall) {
-        MultiPartBlockStateBuilder builder = ((MultiPartBlockStateBuilder.PartBuilder)this.getMultipartBuilder(block).part().modelFile(post).addModel()).condition(EDWallBlock.UP, new Boolean[]{true}).end();
+    public void newWallBlock(CogworkWallBlock block, ModelFile post, ModelFile side, ModelFile sideTall) {
+        MultiPartBlockStateBuilder builder = ((MultiPartBlockStateBuilder.PartBuilder)this.getMultipartBuilder(block).part().modelFile(post).addModel()).condition(CogworkWallBlock.UP, new Boolean[]{true}).end();
         WALL_PROPS.entrySet().stream().filter((e) -> ((Direction)e.getKey()).getAxis().isHorizontal()).forEach((e) -> {
             this.newWallSidePart(builder, side, e, WallSide.LOW);
             this.newWallSidePart(builder, sideTall, e, WallSide.TALL);
@@ -309,31 +309,31 @@ public class EDBlockStateProvider extends BlockStateProvider {
     }
 
     /* New Door Block */
-    public void newDoorBlock(EDDoorBlock block, ResourceLocation bottom, ResourceLocation top) {
+    public void newDoorBlock(CogworkDoorBlock block, ResourceLocation bottom, ResourceLocation top) {
         this.newDoorBlockInternal(block, this.key(block).toString(), bottom, top);
     }
 
-    public void newDoorBlock(EDDoorBlock block, String name, ResourceLocation bottom, ResourceLocation top) {
+    public void newDoorBlock(CogworkDoorBlock block, String name, ResourceLocation bottom, ResourceLocation top) {
         this.newDoorBlockInternal(block, name + "_door", bottom, top);
     }
 
-    public void newDoorBlockWithRenderType(EDDoorBlock block, ResourceLocation bottom, ResourceLocation top, String renderType) {
+    public void newDoorBlockWithRenderType(CogworkDoorBlock block, ResourceLocation bottom, ResourceLocation top, String renderType) {
         this.newDoorBlockInternalWithRenderType(block, this.key(block).toString(), bottom, top, ResourceLocation.tryParse(renderType));
     }
 
-    public void newDoorBlockWithRenderType(EDDoorBlock block, String name, ResourceLocation bottom, ResourceLocation top, String renderType) {
+    public void newDoorBlockWithRenderType(CogworkDoorBlock block, String name, ResourceLocation bottom, ResourceLocation top, String renderType) {
         this.newDoorBlockInternalWithRenderType(block, name + "_door", bottom, top, ResourceLocation.tryParse(renderType));
     }
 
-    public void newDoorBlockWithRenderType(EDDoorBlock block, ResourceLocation bottom, ResourceLocation top, ResourceLocation renderType) {
+    public void newDoorBlockWithRenderType(CogworkDoorBlock block, ResourceLocation bottom, ResourceLocation top, ResourceLocation renderType) {
         this.newDoorBlockInternalWithRenderType(block, this.key(block).toString(), bottom, top, renderType);
     }
 
-    public void newDoorBlockWithRenderType(EDDoorBlock block, String name, ResourceLocation bottom, ResourceLocation top, ResourceLocation renderType) {
+    public void newDoorBlockWithRenderType(CogworkDoorBlock block, String name, ResourceLocation bottom, ResourceLocation top, ResourceLocation renderType) {
         this.newDoorBlockInternalWithRenderType(block, name + "_door", bottom, top, renderType);
     }
 
-    private void newDoorBlockInternal(EDDoorBlock block, String baseName, ResourceLocation bottom, ResourceLocation top) {
+    private void newDoorBlockInternal(CogworkDoorBlock block, String baseName, ResourceLocation bottom, ResourceLocation top) {
         ModelFile bottomLeft = this.models().doorBottomLeft(baseName + "_bottom_left", bottom, top);
         ModelFile bottomLeftOpen = this.models().doorBottomLeftOpen(baseName + "_bottom_left_open", bottom, top);
         ModelFile bottomRight = this.models().doorBottomRight(baseName + "_bottom_right", bottom, top);
@@ -345,7 +345,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         this.newDoorBlock(block, bottomLeft, bottomLeftOpen, bottomRight, bottomRightOpen, topLeft, topLeftOpen, topRight, topRightOpen);
     }
 
-    private void newDoorBlockInternalWithRenderType(EDDoorBlock block, String baseName, ResourceLocation bottom, ResourceLocation top, ResourceLocation renderType) {
+    private void newDoorBlockInternalWithRenderType(CogworkDoorBlock block, String baseName, ResourceLocation bottom, ResourceLocation top, ResourceLocation renderType) {
         ModelFile bottomLeft = ((BlockModelBuilder)this.models().doorBottomLeft(baseName + "_bottom_left", bottom, top)).renderType(renderType);
         ModelFile bottomLeftOpen = ((BlockModelBuilder)this.models().doorBottomLeftOpen(baseName + "_bottom_left_open", bottom, top)).renderType(renderType);
         ModelFile bottomRight = ((BlockModelBuilder)this.models().doorBottomRight(baseName + "_bottom_right", bottom, top)).renderType(renderType);
@@ -357,12 +357,12 @@ public class EDBlockStateProvider extends BlockStateProvider {
         this.newDoorBlock(block, bottomLeft, bottomLeftOpen, bottomRight, bottomRightOpen, topLeft, topLeftOpen, topRight, topRightOpen);
     }
 
-    public void newDoorBlock(EDDoorBlock block, ModelFile bottomLeft, ModelFile bottomLeftOpen, ModelFile bottomRight, ModelFile bottomRightOpen, ModelFile topLeft, ModelFile topLeftOpen, ModelFile topRight, ModelFile topRightOpen) {
+    public void newDoorBlock(CogworkDoorBlock block, ModelFile bottomLeft, ModelFile bottomLeftOpen, ModelFile bottomRight, ModelFile bottomRightOpen, ModelFile topLeft, ModelFile topLeftOpen, ModelFile topRight, ModelFile topRightOpen) {
         this.getVariantBuilder(block).forAllStatesExcept((state) -> {
-            int yRot = (int)((Direction)state.getValue(EDDoorBlock.FACING)).toYRot() + 90;
-            boolean right = state.getValue(EDDoorBlock.HINGE) == DoorHingeSide.RIGHT;
-            boolean open = (Boolean)state.getValue(EDDoorBlock.OPEN);
-            boolean lower = state.getValue(EDDoorBlock.HALF) == DoubleBlockHalf.LOWER;
+            int yRot = (int)((Direction)state.getValue(CogworkDoorBlock.FACING)).toYRot() + 90;
+            boolean right = state.getValue(CogworkDoorBlock.HINGE) == DoorHingeSide.RIGHT;
+            boolean open = (Boolean)state.getValue(CogworkDoorBlock.OPEN);
+            boolean lower = state.getValue(CogworkDoorBlock.HALF) == DoubleBlockHalf.LOWER;
             if (open) {
                 yRot += 90;
             }
@@ -402,50 +402,50 @@ public class EDBlockStateProvider extends BlockStateProvider {
     }
 
     /* New Trap Door Block */
-    public void newTrapdoorBlock(EDTrapDoorBlock block, ResourceLocation texture, boolean orientable) {
+    public void newTrapdoorBlock(CogworkTrapDoorBlock block, ResourceLocation texture, boolean orientable) {
         newTrapdoorBlockInternal(block, key(block).toString(), texture, orientable);
     }
 
-    public void newTrapdoorBlock(EDTrapDoorBlock block, String name, ResourceLocation texture, boolean orientable) {
+    public void newTrapdoorBlock(CogworkTrapDoorBlock block, String name, ResourceLocation texture, boolean orientable) {
         newTrapdoorBlockInternal(block, name + "_trapdoor", texture, orientable);
     }
 
-    public void newTrapdoorBlockWithRenderType(EDTrapDoorBlock block, ResourceLocation texture, boolean orientable, String renderType) {
+    public void newTrapdoorBlockWithRenderType(CogworkTrapDoorBlock block, ResourceLocation texture, boolean orientable, String renderType) {
         newTrapdoorBlockInternalWithRenderType(block, key(block).toString(), texture, orientable, ResourceLocation.tryParse(renderType));
     }
 
-    public void newTrapdoorBlockWithRenderType(EDTrapDoorBlock block, String name, ResourceLocation texture, boolean orientable, String renderType) {
+    public void newTrapdoorBlockWithRenderType(CogworkTrapDoorBlock block, String name, ResourceLocation texture, boolean orientable, String renderType) {
         newTrapdoorBlockInternalWithRenderType(block, name + "_trapdoor", texture, orientable, ResourceLocation.tryParse(renderType));
     }
 
-    public void newTrapdoorBlockWithRenderType(EDTrapDoorBlock block, ResourceLocation texture, boolean orientable, ResourceLocation renderType) {
+    public void newTrapdoorBlockWithRenderType(CogworkTrapDoorBlock block, ResourceLocation texture, boolean orientable, ResourceLocation renderType) {
         newTrapdoorBlockInternalWithRenderType(block, key(block).toString(), texture, orientable, renderType);
     }
 
-    public void newTrapdoorBlockWithRenderType(EDTrapDoorBlock block, String name, ResourceLocation texture, boolean orientable, ResourceLocation renderType) {
+    public void newTrapdoorBlockWithRenderType(CogworkTrapDoorBlock block, String name, ResourceLocation texture, boolean orientable, ResourceLocation renderType) {
         newTrapdoorBlockInternalWithRenderType(block, name + "_trapdoor", texture, orientable, renderType);
     }
 
-    private void newTrapdoorBlockInternal(EDTrapDoorBlock block, String baseName, ResourceLocation texture, boolean orientable) {
+    private void newTrapdoorBlockInternal(CogworkTrapDoorBlock block, String baseName, ResourceLocation texture, boolean orientable) {
         ModelFile bottom = orientable ? models().trapdoorOrientableBottom(baseName + "_bottom", texture) : models().trapdoorBottom(baseName + "_bottom", texture);
         ModelFile top = orientable ? models().trapdoorOrientableTop(baseName + "_top", texture) : models().trapdoorTop(baseName + "_top", texture);
         ModelFile open = orientable ? models().trapdoorOrientableOpen(baseName + "_open", texture) : models().trapdoorOpen(baseName + "_open", texture);
         newTrapdoorBlock(block, bottom, top, open, orientable);
     }
 
-    private void newTrapdoorBlockInternalWithRenderType(EDTrapDoorBlock block, String baseName, ResourceLocation texture, boolean orientable, ResourceLocation renderType) {
+    private void newTrapdoorBlockInternalWithRenderType(CogworkTrapDoorBlock block, String baseName, ResourceLocation texture, boolean orientable, ResourceLocation renderType) {
         ModelFile bottom = orientable ? models().trapdoorOrientableBottom(baseName + "_bottom", texture).renderType(renderType) : models().trapdoorBottom(baseName + "_bottom", texture).renderType(renderType);
         ModelFile top = orientable ? models().trapdoorOrientableTop(baseName + "_top", texture).renderType(renderType) : models().trapdoorTop(baseName + "_top", texture).renderType(renderType);
         ModelFile open = orientable ? models().trapdoorOrientableOpen(baseName + "_open", texture).renderType(renderType) : models().trapdoorOpen(baseName + "_open", texture).renderType(renderType);
         newTrapdoorBlock(block, bottom, top, open, orientable);
     }
 
-    public void newTrapdoorBlock(EDTrapDoorBlock block, ModelFile bottom, ModelFile top, ModelFile open, boolean orientable) {
+    public void newTrapdoorBlock(CogworkTrapDoorBlock block, ModelFile bottom, ModelFile top, ModelFile open, boolean orientable) {
         getVariantBuilder(block).forAllStatesExcept(state -> {
             int xRot = 0;
-            int yRot = ((int) state.getValue(EDTrapDoorBlock.FACING).toYRot()) + 180;
-            boolean isOpen = state.getValue(EDTrapDoorBlock.OPEN);
-            if (orientable && isOpen && state.getValue(EDTrapDoorBlock.HALF) == Half.TOP) {
+            int yRot = ((int) state.getValue(CogworkTrapDoorBlock.FACING).toYRot()) + 180;
+            boolean isOpen = state.getValue(CogworkTrapDoorBlock.OPEN);
+            if (orientable && isOpen && state.getValue(CogworkTrapDoorBlock.HALF) == Half.TOP) {
                 xRot += 180;
                 yRot += 180;
             }
@@ -458,7 +458,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
             ModelFile model;
             if (isOpen) {
                 model = open;
-            } else if (state.getValue(EDTrapDoorBlock.HALF) == Half.TOP) {
+            } else if (state.getValue(CogworkTrapDoorBlock.HALF) == Half.TOP) {
                 model = top;
             } else {
                 model = bottom;
@@ -469,6 +469,6 @@ public class EDBlockStateProvider extends BlockStateProvider {
                     .rotationX(xRot)
                     .rotationY(yRot)
                     .build();
-        }, EDTrapDoorBlock.POWERED, EDTrapDoorBlock.WATERLOGGED);
+        }, CogworkTrapDoorBlock.POWERED, CogworkTrapDoorBlock.WATERLOGGED);
     }
 }

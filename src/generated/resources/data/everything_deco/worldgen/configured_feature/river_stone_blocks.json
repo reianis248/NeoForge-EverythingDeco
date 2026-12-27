@@ -1,0 +1,37 @@
+{
+  "type": "cogwork:stratified_stone",
+  "config": {
+    "horizontal_radius": 12,
+    "layers": [
+      {
+        "max_depth": 1,
+        "require_water_contact": true,
+        "state": {
+          "Name": "everything_deco:wetstone"
+        }
+      },
+      {
+        "max_depth": 4,
+        "state": {
+          "Name": "everything_deco:riverstone"
+        }
+      },
+      {
+        "max_depth": 16,
+        "min_depth": 5,
+        "state": {
+          "Name": "everything_deco:dark_riverstone"
+        }
+      }
+    ],
+    "max_depth": 9,
+    "max_origin_y": 65,
+    "max_surface_y": 65,
+    "min_origin_y": 48,
+    "min_surface_y": 48,
+    "replaceable": {
+      "predicate_type": "minecraft:tag_match",
+      "tag": "everything_deco:river_replaceables"
+    }
+  }
+}

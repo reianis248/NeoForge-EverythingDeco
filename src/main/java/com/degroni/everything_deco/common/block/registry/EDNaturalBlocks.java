@@ -1,7 +1,7 @@
 package com.degroni.everything_deco.common.block.registry;
 
+import com.boundedteam.cogwork.common.properties.holder.CogworkMudBlock;
 import com.degroni.everything_deco.EverythingDeco;
-import com.degroni.everything_deco.common.block.helper.EDMudBlock;
 import com.degroni.everything_deco.common.item.EDModItems;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.valueproviders.ConstantInt;
@@ -20,8 +20,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
-import static com.degroni.everything_deco.common.block.properties.EDBlockProperties.mudProperties;
-import static com.degroni.everything_deco.common.block.properties.EDBlockProperties.nyliumProperties;
+import static com.boundedteam.cogwork.common.properties.CogworkBlockProperties.*;
+
 
 public class EDNaturalBlocks {
     public static final DeferredRegister.Blocks NATURALBLOCK = DeferredRegister.createBlocks(EverythingDeco.MOD_ID);
@@ -59,9 +59,9 @@ public class EDNaturalBlocks {
 //    );
 
     public static final DeferredBlock<Block> MUD = registerBlock("mud",
-            () -> new EDMudBlock(mudProperties(MapColor.COLOR_BROWN), () -> Blocks.MUD));
+            () -> new CogworkMudBlock(mudProperties(MapColor.COLOR_BROWN), () -> Blocks.MUD));
     public static final DeferredBlock<Block> LIGHT_MUD = registerBlock("light_mud",
-            () -> new EDMudBlock(mudProperties(MapColor.COLOR_BROWN), MUD));
+            () -> new CogworkMudBlock(mudProperties(MapColor.COLOR_BROWN), MUD));
     public static final DeferredBlock<Block> BLANCHED_NYLIUM = registerBlock("blanched_nylium",
             () -> new NyliumBlock(nyliumProperties()));
 
@@ -89,14 +89,6 @@ public class EDNaturalBlocks {
 
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
         EDModItems.ITEM.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
-    }
-
-    public static boolean always(BlockState state, BlockGetter level, BlockPos pos) {
-        return true;
-    }
-
-    public static boolean always(BlockState blockState, BlockGetter blockGetter, BlockPos blockPos, EntityType<?> entityType) {
-        return true;
     }
 
     public static void register(IEventBus eventBus) {

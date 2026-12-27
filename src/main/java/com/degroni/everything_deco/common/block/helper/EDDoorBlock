@@ -37,8 +37,11 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-public class EDDoorBlock extends Block {
-    public static final MapCodec<EDDoorBlock> CODEC = RecordCodecBuilder.mapCodec((p_308821_) -> p_308821_.group(EDBlockSetType.CODEC.fieldOf("block_set_type").forGetter(EDDoorBlock::type), propertiesCodec()).apply(p_308821_, EDDoorBlock::new));
+public class EDDoorBlock extends DoorBlock {
+    public static final MapCodec<EDDoorBlock> CODEC = RecordCodecBuilder.mapCodec((p_308821_) -> p_308821_.group(
+            EDBlockSetType.CODEC.fieldOf("block_set_type").forGetter(EDDoorBlock::edType),
+            propertiesCodec()
+    ).apply(p_308821_, EDDoorBlock::new));
     public static final DirectionProperty FACING;
     public static final BooleanProperty OPEN;
     public static final EnumProperty<DoorHingeSide> HINGE;
@@ -49,101 +52,96 @@ public class EDDoorBlock extends Block {
     protected static final VoxelShape NORTH_AABB;
     protected static final VoxelShape WEST_AABB;
     protected static final VoxelShape EAST_AABB;
-    private final EDBlockSetType type;
+    private final EDBlockSetType edType;
 
+    @Override
     public MapCodec<? extends EDDoorBlock> codec() {
         return CODEC;
     }
 
     public EDDoorBlock(EDBlockSetType type, BlockBehaviour.Properties properties) {
-        super(properties.sound(type.soundType()));
-        this.type = type;
-        this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(OPEN, false).setValue(HINGE, DoorHingeSide.LEFT).setValue(POWERED, false).setValue(HALF, DoubleBlockHalf.LOWER));
+        super(type.toBlockSetType(), properties.sound(type.soundType()));
+        this.edType = type;
+        this.registerDefaultState(this.stateDefinition.any()
+                .setValue(FACING, Direction.NORTH)
+                .setValue(OPEN, false)
+                .setValue(HINGE, DoorHingeSide.LEFT)
+                .setValue(POWERED, false)
+                .setValue(HALF, DoubleBlockHalf.LOWER));
     }
 
-    public EDBlockSetType type() {
-        return this.type;
+    public EDBlockSetType edType() {
+        return this.edType;
     }
 
+    @Override
     protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         Direction direction = state.getValue(FACING);
-        boolean flag = !state.getValue(OPEN);
-        boolean flag1 = state.getValue(HINGE) == DoorHingeSide.RIGHT;
-        VoxelShape var10000;
-        switch (direction) {
-            case SOUTH -> var10000 = flag ? SOUTH_AABB : (flag1 ? EAST_AABB : WEST_AABB);
-            case WEST -> var10000 = flag ? WEST_AABB : (flag1 ? SOUTH_AABB : NORTH_AABB);
-            case NORTH -> var10000 = flag ? NORTH_AABB : (flag1 ? WEST_AABB : EAST_AABB);
-            default -> var10000 = flag ? EAST_AABB : (flag1 ? NORTH_AABB : SOUTH_AABB);
-        }
-
-        return var10000;
+        boolean closed = !state.getValue(OPEN);
+        boolean rightHinge = state.getValue(HINGE) == DoorHingeSide.RIGHT;
+        return switch (direction) {
+            case SOUTH -> closed ? SOUTH_AABB : (rightHinge ? EAST_AABB : WEST_AABB);
+            case WEST -> closed ? WEST_AABB : (rightHinge ? SOUTH_AABB : NORTH_AABB);
+            case NORTH -> closed ? NORTH_AABB : (rightHinge ? WEST_AABB : EAST_AABB);
+            default -> closed ? EAST_AABB : (rightHinge ? NORTH_AABB : SOUTH_AABB);
+        };
     }
 
+    @Override
     protected BlockState updateShape(BlockState state, Direction facing, BlockState facingState, LevelAccessor level, BlockPos currentPos, BlockPos facingPos) {
         DoubleBlockHalf doubleblockhalf = state.getValue(HALF);
         if (facing.getAxis() == Axis.Y && doubleblockhalf == DoubleBlockHalf.LOWER == (facing == Direction.UP)) {
-            return facingState.getBlock() instanceof EDDoorBlock && facingState.getValue(HALF) != doubleblockhalf ? facingState.setValue(HALF, doubleblockhalf) : Blocks.AIR.defaultBlockState();
+            return facingState.getBlock() instanceof EDDoorBlock && facingState.getValue(HALF) != doubleblockhalf
+                    ? facingState.setValue(HALF, doubleblockhalf)
+                    : Blocks.AIR.defaultBlockState();
         } else {
-            return doubleblockhalf == DoubleBlockHalf.LOWER && facing == Direction.DOWN && !state.canSurvive(level, currentPos) ? Blocks.AIR.defaultBlockState() : super.updateShape(state, facing, facingState, level, currentPos, facingPos);
+            return doubleblockhalf == DoubleBlockHalf.LOWER && facing == Direction.DOWN && !state.canSurvive(level, currentPos)
+                    ? Blocks.AIR.defaultBlockState()
+                    : super.updateShape(state, facing, facingState, level, currentPos, facingPos);
         }
     }
 
+    @Override
     protected void onExplosionHit(BlockState state, Level level, BlockPos pos, Explosion explosion, BiConsumer<ItemStack, BlockPos> dropConsumer) {
-        if (explosion.canTriggerBlocks() && state.getValue(HALF) == DoubleBlockHalf.LOWER && this.type.canOpenByWindCharge() && !state.getValue(POWERED)) {
+        if (explosion.canTriggerBlocks() && state.getValue(HALF) == DoubleBlockHalf.LOWER && this.edType.canOpenByWindCharge() && !state.getValue(POWERED)) {
             this.setOpen(null, level, state, pos, !this.isOpen(state));
         }
 
         super.onExplosionHit(state, level, pos, explosion, dropConsumer);
     }
 
+    @Override
     public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
-        if (!level.isClientSide && (player.isCreative() || !player.hasCorrectToolForDrops(state, level, pos))) {
-            // Replaced protected DoublePlantBlock.preventDropFromBottomPart with safe manual half-removal
-            DoubleBlockHalf half = state.getValue(HALF);
-            if (half == DoubleBlockHalf.LOWER) {
-                BlockPos abovePos = pos.above();
-                BlockState aboveState = level.getBlockState(abovePos);
-                if (aboveState.is(this) && aboveState.getValue(HALF) == DoubleBlockHalf.UPPER) {
-                    level.setBlock(abovePos, Blocks.AIR.defaultBlockState(), 35);
-                    level.levelEvent(player, 2001, abovePos, Block.getId(aboveState));
-                }
-            } else {
-                BlockPos belowPos = pos.below();
-                BlockState belowState = level.getBlockState(belowPos);
-                if (belowState.is(this) && belowState.getValue(HALF) == DoubleBlockHalf.LOWER) {
-                    level.setBlock(belowPos, Blocks.AIR.defaultBlockState(), 35);
-                    level.levelEvent(player, 2001, belowPos, Block.getId(belowState));
-                }
-            }
-        }
-
         return super.playerWillDestroy(level, pos, state, player);
     }
 
+    @Override
     protected boolean isPathfindable(BlockState state, PathComputationType pathComputationType) {
-        boolean var10000;
-        switch (pathComputationType) {
-            case LAND, AIR -> var10000 = state.getValue(OPEN);
-            case WATER -> var10000 = false;
-            default -> throw new MatchException(null, null);
-        }
-
-        return var10000;
+        return switch (pathComputationType) {
+            case LAND, AIR -> state.getValue(OPEN);
+            case WATER -> false;
+        };
     }
 
+    @Override
     @Nullable
     public BlockState getStateForPlacement(BlockPlaceContext context) {
         BlockPos blockpos = context.getClickedPos();
         Level level = context.getLevel();
         if (blockpos.getY() < level.getMaxBuildHeight() - 1 && level.getBlockState(blockpos.above()).canBeReplaced(context)) {
             boolean flag = level.hasNeighborSignal(blockpos) || level.hasNeighborSignal(blockpos.above());
-            return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection()).setValue(HINGE, this.getHinge(context)).setValue(POWERED, flag).setValue(OPEN, flag).setValue(HALF, DoubleBlockHalf.LOWER);
+            return this.defaultBlockState()
+                    .setValue(FACING, context.getHorizontalDirection())
+                    .setValue(HINGE, this.getHinge(context))
+                    .setValue(POWERED, flag)
+                    .setValue(OPEN, flag)
+                    .setValue(HALF, DoubleBlockHalf.LOWER);
         } else {
             return null;
         }
     }
 
+    @Override
     public void setPlacedBy(Level level, BlockPos pos, BlockState state, LivingEntity placer, ItemStack stack) {
         level.setBlock(pos.above(), state.setValue(HALF, DoubleBlockHalf.UPPER), 3);
     }
@@ -163,7 +161,10 @@ public class EDDoorBlock extends Block {
         BlockState blockstate2 = blockgetter.getBlockState(blockpos4);
         BlockPos blockpos5 = blockpos1.relative(direction2);
         BlockState blockstate3 = blockgetter.getBlockState(blockpos5);
-        int i = (blockstate.isCollisionShapeFullBlock(blockgetter, blockpos2) ? -1 : 0) + (blockstate1.isCollisionShapeFullBlock(blockgetter, blockpos3) ? -1 : 0) + (blockstate2.isCollisionShapeFullBlock(blockgetter, blockpos4) ? 1 : 0) + (blockstate3.isCollisionShapeFullBlock(blockgetter, blockpos5) ? 1 : 0);
+        int i = (blockstate.isCollisionShapeFullBlock(blockgetter, blockpos2) ? -1 : 0)
+                + (blockstate1.isCollisionShapeFullBlock(blockgetter, blockpos3) ? -1 : 0)
+                + (blockstate2.isCollisionShapeFullBlock(blockgetter, blockpos4) ? 1 : 0)
+                + (blockstate3.isCollisionShapeFullBlock(blockgetter, blockpos5) ? 1 : 0);
         boolean flag = blockstate.getBlock() instanceof EDDoorBlock && blockstate.getValue(HALF) == DoubleBlockHalf.LOWER;
         boolean flag1 = blockstate2.getBlock() instanceof EDDoorBlock && blockstate2.getValue(HALF) == DoubleBlockHalf.LOWER;
         if ((!flag || flag1) && i <= 0) {
@@ -182,8 +183,9 @@ public class EDDoorBlock extends Block {
         }
     }
 
+    @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
-        if (!this.type.canOpenByHand()) {
+        if (!this.edType.canOpenByHand()) {
             return InteractionResult.PASS;
         } else {
             state = state.cycle(OPEN);
@@ -194,19 +196,21 @@ public class EDDoorBlock extends Block {
         }
     }
 
+    @Override
     public boolean isOpen(BlockState state) {
         return state.getValue(OPEN);
     }
 
+    @Override
     public void setOpen(@Nullable Entity entity, Level level, BlockState state, BlockPos pos, boolean open) {
         if (state.is(this) && state.getValue(OPEN) != open) {
             level.setBlock(pos, state.setValue(OPEN, open), 10);
             this.playSound(entity, level, pos, open);
             level.gameEvent(entity, open ? GameEvent.BLOCK_OPEN : GameEvent.BLOCK_CLOSE, pos);
         }
-
     }
 
+    @Override
     protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos fromPos, boolean isMoving) {
         boolean flag = level.hasNeighborSignal(pos) || level.hasNeighborSignal(pos.relative(state.getValue(HALF) == DoubleBlockHalf.LOWER ? Direction.UP : Direction.DOWN));
         if (!this.defaultBlockState().is(block) && flag != state.getValue(POWERED)) {
@@ -217,9 +221,9 @@ public class EDDoorBlock extends Block {
 
             level.setBlock(pos, state.setValue(POWERED, flag).setValue(OPEN, flag), 2);
         }
-
     }
 
+    @Override
     protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
         BlockPos blockpos = pos.below();
         BlockState blockstate = level.getBlockState(blockpos);
@@ -227,21 +231,25 @@ public class EDDoorBlock extends Block {
     }
 
     private void playSound(@Nullable Entity source, Level level, BlockPos pos, boolean isOpening) {
-        level.playSound(source, pos, isOpening ? this.type.doorOpen() : this.type.doorClose(), SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
+        level.playSound(source, pos, isOpening ? this.edType.doorOpen() : this.edType.doorClose(), SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
     }
 
+    @Override
     protected BlockState rotate(BlockState state, Rotation rotation) {
         return state.setValue(FACING, rotation.rotate(state.getValue(FACING)));
     }
 
+    @Override
     protected BlockState mirror(BlockState state, Mirror mirror) {
         return mirror == Mirror.NONE ? state : state.rotate(mirror.getRotation(state.getValue(FACING))).cycle(HINGE);
     }
 
+    @Override
     protected long getSeed(BlockState state, BlockPos pos) {
         return Mth.getSeed(pos.getX(), pos.below(state.getValue(HALF) == DoubleBlockHalf.LOWER ? 0 : 1).getY(), pos.getZ());
     }
 
+    @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         builder.add(HALF, FACING, OPEN, HINGE, POWERED);
     }
@@ -251,14 +259,7 @@ public class EDDoorBlock extends Block {
     }
 
     public static boolean isWoodenDoor(BlockState state) {
-        Block var2 = state.getBlock();
-        if (var2 instanceof EDDoorBlock doorblock) {
-            if (doorblock.type().canOpenByHand()) {
-                return true;
-            }
-        }
-
-        return false;
+        return state.getBlock() instanceof EDDoorBlock doorblock && doorblock.edType().canOpenByHand();
     }
 
     static {

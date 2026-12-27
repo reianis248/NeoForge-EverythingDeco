@@ -1,7 +1,7 @@
 package com.degroni.everything_deco.common.block.registry;
 
+import com.boundedteam.cogwork.common.properties.holder.CogworkMapColor;
 import com.degroni.everything_deco.EverythingDeco;
-import com.degroni.everything_deco.common.block.properties.EDMapColor;
 import com.degroni.everything_deco.common.item.EDModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -12,20 +12,20 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
-import static com.degroni.everything_deco.common.block.properties.EDBlockProperties.calciteStoneProperties;
+import static com.boundedteam.cogwork.common.properties.CogworkBlockProperties.*;
 
 public class EDStoneBlocks {
     public static final DeferredRegister.Blocks STONE = DeferredRegister.createBlocks(EverythingDeco.MOD_ID);
 
     public static final DeferredBlock<Block> RIVERSTONE = registerStoneBlock(
             "riverstone",
-            () -> new Block(calciteStoneProperties(EDMapColor.RIVERSTONE)));
+            () -> new Block(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
     public static final DeferredBlock<Block> DARK_RIVERSTONE = registerStoneBlock(
             "dark_riverstone",
-            () -> new Block(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new Block(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
     public static final DeferredBlock<Block> WETSTONE = registerStoneBlock(
             "wetstone",
-            () -> new Block(calciteStoneProperties(EDMapColor.DARKSTONE)));
+            () -> new Block(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
 
 
     private static <T extends Block> DeferredBlock<T> registerStoneBlock(String name, Supplier<T> block) {
