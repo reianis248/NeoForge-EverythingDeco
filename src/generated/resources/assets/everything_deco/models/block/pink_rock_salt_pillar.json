@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "everything_deco:block/pink_rock_salt_pillar_top",
+    "side": "everything_deco:block/pink_rock_salt_pillar"
+  }
+}

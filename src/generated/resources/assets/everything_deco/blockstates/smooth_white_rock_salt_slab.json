@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "everything_deco:block/smooth_white_rock_salt_slab"
+    },
+    "type=double": {
+      "model": "everything_deco:block/smooth_white_rock_salt"
+    },
+    "type=top": {
+      "model": "everything_deco:block/smooth_white_rock_salt_slab_top"
+    }
+  }
+}

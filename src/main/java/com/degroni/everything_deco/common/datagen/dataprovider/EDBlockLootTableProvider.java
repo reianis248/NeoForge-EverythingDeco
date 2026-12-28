@@ -91,6 +91,7 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(EDWalls.SMALL_CACTUS.get());
 
 
+
         dropSelf(EDMetalBlocks.CUT_IRON.get());
         dropSelf(EDMetalBlocks.CUT_IRON_STAIRS.get());
         add(EDMetalBlocks.CUT_IRON_SLAB.get(),
@@ -120,6 +121,7 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
                 block -> createDoorTable(EDMetalBlocks.BRONZE_DOOR.get()));
         dropSelf(EDMetalBlocks.BRONZE_TRAPDOOR.get());
         dropSelf(EDMetalBlocks.BRONZE_BARS.get());
+
 
 
         dropSelf(EDBuildingBlocks.COBBLESTONE_BRICKS.get());
@@ -193,6 +195,51 @@ public class EDBlockLootTableProvider extends BlockLootSubProvider {
         add(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get(),
                 block -> createSlabItemTable(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get()));
         dropSelf(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
+
+
+
+        dropSelf(EDBuildingBlocks.WHITE_ROCK_SALT.get());
+        dropSelf(EDBuildingBlocks.WHITE_ROCK_SALT_STAIRS.get());
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.WHITE_ROCK_SALT_SLAB.get()));
+        dropSelf(EDWalls.WHITE_ROCK_SALT_WALL.get());
+
+        dropSelf(EDBuildingBlocks.CHISELED_WHITE_ROCK_SALT.get());
+        dropSelf(EDBuildingBlocks.WHITE_ROCK_SALT_PILLAR.get());
+
+        dropSelf(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get());
+        dropSelf(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_STAIRS.get());
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_SLAB.get()));
+        dropSelf(EDWalls.WHITE_ROCK_SALT_BRICK_WALL.get());
+
+        dropSelf(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get());
+        dropSelf(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_STAIRS.get());
+        add(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_SLAB.get()));
+        dropSelf(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL.get());
+
+
+        dropSelf(EDBuildingBlocks.PINK_ROCK_SALT.get());
+        dropSelf(EDBuildingBlocks.PINK_ROCK_SALT_STAIRS.get());
+        add(EDBuildingBlocks.PINK_ROCK_SALT_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.PINK_ROCK_SALT_SLAB.get()));
+        dropSelf(EDWalls.PINK_ROCK_SALT_WALL.get());
+
+        dropSelf(EDBuildingBlocks.CHISELED_PINK_ROCK_SALT.get());
+        dropSelf(EDBuildingBlocks.PINK_ROCK_SALT_PILLAR.get());
+
+        dropSelf(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get());
+        dropSelf(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_STAIRS.get());
+        add(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_SLAB.get()));
+        dropSelf(EDWalls.PINK_ROCK_SALT_BRICK_WALL.get());
+
+        dropSelf(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get());
+        dropSelf(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_STAIRS.get());
+        add(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_SLAB.get(),
+                block -> createSlabItemTable(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_SLAB.get()));
+        dropSelf(EDWalls.SMOOTH_PINK_ROCK_SALT_WALL.get());
     }
 
     @Override

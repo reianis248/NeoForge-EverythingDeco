@@ -161,6 +161,19 @@ public class EDWalls {
     public static final DeferredBlock<WallBlock> WETSTONE_WALL = registerWallBlock(
             "wetstone_wall",
             () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+    public static final DeferredBlock<WallBlock> WHITE_ROCK_SALT_WALL = registerWallBlock(
+            "white_rock_salt_wall",
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<WallBlock> PINK_ROCK_SALT_WALL = registerWallBlock(
+            "pink_rock_salt_wall",
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+
+    public static final DeferredBlock<WallBlock> SMOOTH_WHITE_ROCK_SALT_WALL = registerWallBlock(
+            "smooth_white_rock_salt_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of()));
+    public static final DeferredBlock<WallBlock> SMOOTH_PINK_ROCK_SALT_WALL = registerWallBlock(
+            "smooth_pink_rock_salt_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.of()));
 
     public static final DeferredBlock<WallBlock> COBBLESTONE_BRICK_WALL = registerWallBlock(
             "cobblestone_brick_wall",
@@ -180,7 +193,12 @@ public class EDWalls {
     public static final DeferredBlock<WallBlock> WETSTONE_BRICK_WALL = registerWallBlock(
             "wetstone_brick_wall",
             () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
-
+    public static final DeferredBlock<WallBlock> WHITE_ROCK_SALT_BRICK_WALL = registerWallBlock(
+            "white_rock_salt_brick_wall",
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<WallBlock> PINK_ROCK_SALT_BRICK_WALL = registerWallBlock(
+            "pink_rock_salt_brick_wall",
+            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
 
     public static final DeferredBlock<WallBlock> BIG_RIVERSTONE_BRICK_WALL = registerWallBlock(
             "big_riverstone_brick_wall",

@@ -17,6 +17,7 @@ import static com.boundedteam.cogwork.common.properties.CogworkBlockProperties.*
 public class EDBuildingBlocks {
     public static final DeferredRegister.Blocks BUILDINGBLOCK = DeferredRegister.createBlocks(EverythingDeco.MOD_ID);
 
+    /* Vanilla */
     public static final DeferredBlock<Block> COBBLESTONE_BRICKS = registerBuildingBlock(
             "cobblestone_bricks",
             () -> new Block(stoneProperties()));
@@ -137,6 +138,83 @@ public class EDBuildingBlocks {
     public static final DeferredBlock<SlabBlock> BIG_WETSTONE_BRICK_SLAB = registerBuildingBlock(
             "big_wetstone_brick_slab",
             () -> new SlabBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+
+
+
+    public static final DeferredBlock<Block> WHITE_ROCK_SALT = registerBuildingBlock(
+            "white_rock_salt",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<StairBlock> WHITE_ROCK_SALT_STAIRS = registerBuildingBlock(
+            "white_rock_salt_stairs",
+            () -> new StairBlock(EDBuildingBlocks.WHITE_ROCK_SALT.get().defaultBlockState(), calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<SlabBlock> WHITE_ROCK_SALT_SLAB = registerBuildingBlock(
+            "white_rock_salt_slab",
+            () -> new SlabBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+
+    public static final DeferredBlock<Block> CHISELED_WHITE_ROCK_SALT = registerBuildingBlock(
+            "chiseled_white_rock_salt",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<RotatedPillarBlock> WHITE_ROCK_SALT_PILLAR = registerBuildingBlock(
+            "white_rock_salt_pillar",
+            () -> new RotatedPillarBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+
+    public static final DeferredBlock<Block> WHITE_ROCK_SALT_BRICKS = registerBuildingBlock(
+            "white_rock_salt_bricks",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<StairBlock> WHITE_ROCK_SALT_BRICK_STAIRS = registerBuildingBlock(
+            "white_rock_salt_brick_stairs",
+            () -> new StairBlock(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get().defaultBlockState(), calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<SlabBlock> WHITE_ROCK_SALT_BRICK_SLAB = registerBuildingBlock(
+            "white_rock_salt_brick_slab",
+            () -> new SlabBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+
+    public static final DeferredBlock<Block> SMOOTH_WHITE_ROCK_SALT = registerBuildingBlock(
+            "smooth_white_rock_salt",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<StairBlock> SMOOTH_WHITE_ROCK_SALT_STAIRS = registerBuildingBlock(
+            "smooth_white_rock_salt_stairs",
+            () -> new StairBlock(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get().defaultBlockState(), calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<SlabBlock> SMOOTH_WHITE_ROCK_SALT_SLAB = registerBuildingBlock(
+            "smooth_white_rock_salt_slab",
+            () -> new SlabBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+
+
+    public static final DeferredBlock<Block> PINK_ROCK_SALT = registerBuildingBlock(
+            "pink_rock_salt",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+    public static final DeferredBlock<StairBlock> PINK_ROCK_SALT_STAIRS = registerBuildingBlock(
+            "pink_rock_salt_stairs",
+            () -> new StairBlock(EDBuildingBlocks.PINK_ROCK_SALT.get().defaultBlockState(), calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+    public static final DeferredBlock<SlabBlock> PINK_ROCK_SALT_SLAB = registerBuildingBlock(
+            "pink_rock_salt_slab",
+            () -> new SlabBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+
+    public static final DeferredBlock<Block> CHISELED_PINK_ROCK_SALT = registerBuildingBlock(
+            "chiseled_pink_rock_salt",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+    public static final DeferredBlock<RotatedPillarBlock> PINK_ROCK_SALT_PILLAR = registerBuildingBlock(
+            "pink_rock_salt_pillar",
+            () -> new RotatedPillarBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+
+    public static final DeferredBlock<Block> PINK_ROCK_SALT_BRICKS = registerBuildingBlock(
+            "pink_rock_salt_bricks",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+    public static final DeferredBlock<StairBlock> PINK_ROCK_SALT_BRICK_STAIRS = registerBuildingBlock(
+            "pink_rock_salt_brick_stairs",
+            () -> new StairBlock(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get().defaultBlockState(), calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<SlabBlock> PINK_ROCK_SALT_BRICK_SLAB = registerBuildingBlock(
+            "pink_rock_salt_brick_slab",
+            () -> new SlabBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+
+    public static final DeferredBlock<Block> SMOOTH_PINK_ROCK_SALT = registerBuildingBlock(
+            "smooth_pink_rock_salt",
+            () -> new Block(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+    public static final DeferredBlock<StairBlock> SMOOTH_PINK_ROCK_SALT_STAIRS = registerBuildingBlock(
+            "smooth_pink_rock_salt_stairs",
+            () -> new StairBlock(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get().defaultBlockState(), calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<SlabBlock> SMOOTH_PINK_ROCK_SALT_SLAB = registerBuildingBlock(
+            "smooth_pink_rock_salt_slab",
+            () -> new SlabBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
 
 
 

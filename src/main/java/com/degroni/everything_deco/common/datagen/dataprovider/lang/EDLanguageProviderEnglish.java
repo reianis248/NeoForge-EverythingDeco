@@ -36,6 +36,7 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDNaturalBlocks.TIN_ORE.get(), "Tin Ore");
         add(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get(), "Deepslate Tin Ore");
 
+
         add(EDWalls.SMALL_OAK_LOG.get(), "Small Oak Log");
         add(EDWalls.STRIPPED_SMALL_OAK_LOG.get(), "Stripped Small Oak Log");
         add(EDWalls.SMALL_SPRUCE_LOG.get(), "Small Spruce Log");
@@ -71,6 +72,7 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDMetalBlocks.CUT_IRON_STAIRS.get(), "Cut Iron Stairs");
         add(EDMetalBlocks.CUT_IRON_SLAB.get(), "Cut Iron Slab");
         add(EDMetalBlocks.CHISELED_IRON.get(), "Chiseled Iron");
+
         add(EDMetalBlocks.TIN_BLOCK.get(), "Block of Tin");
         add(EDMetalBlocks.CUT_TIN.get(), "Cut Tin");
         add(EDMetalBlocks.CUT_TIN_STAIRS.get(), "Cut Tin Stairs");
@@ -80,6 +82,7 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDMetalBlocks.TIN_DOOR.get(), "Tin Door");
         add(EDMetalBlocks.TIN_TRAPDOOR.get(), "Tin Trapdoor");
         add(EDMetalBlocks.TIN_BARS.get(), "Tin Bars");
+
         add(EDMetalBlocks.BRONZE_BLOCK.get(), "Block of Bronze");
         add(EDMetalBlocks.CUT_BRONZE.get(), "Cut Bronze");
         add(EDMetalBlocks.CUT_BRONZE_STAIRS.get(), "Cut Bronze Stairs");
@@ -89,6 +92,7 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDMetalBlocks.BRONZE_DOOR.get(), "Bronze Door");
         add(EDMetalBlocks.BRONZE_TRAPDOOR.get(), "Bronze Trapdoor");
         add(EDMetalBlocks.BRONZE_BARS.get(), "Bronze Bars");
+
 
         add(EDBuildingBlocks.COBBLESTONE_BRICKS.get(), "Cobblestone Bricks");
         add(EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get(), "Cobblestone Brick Stairs");
@@ -105,6 +109,7 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get(), "Blackstone Brick Slab");
         add(EDWalls.BLACKSTONE_BRICK_WALL.get(), "Blackstone Brick Wall");
 
+
         add(EDStoneBlocks.RIVERSTONE.get(), "Riverstone");
         add(EDBuildingBlocks.RIVERSTONE_STAIRS.get(), "Riverstone Stairs");
         add(EDBuildingBlocks.RIVERSTONE_SLAB.get(), "Riverstone Slab");
@@ -119,6 +124,7 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS.get(), "Big Riverstone Brick Stairs");
         add(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB.get(), "Big Riverstone Brick Slab");
         add(EDWalls.BIG_RIVERSTONE_BRICK_WALL.get(), "Big Riverstone Brick Wall");
+
 
         add(EDStoneBlocks.DARK_RIVERSTONE.get(), "Dark Riverstone");
         add(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get(), "Dark Riverstone Stairs");
@@ -135,6 +141,7 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB.get(), "Big Dark Riverstone Brick Slab");
         add(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get(), "Big Dark Riverstone Brick Wall");
 
+
         add(EDStoneBlocks.WETSTONE.get(), "Wetstone");
         add(EDBuildingBlocks.WETSTONE_STAIRS.get(), "Wetstone Stairs");
         add(EDBuildingBlocks.WETSTONE_SLAB.get(), "Wetstone Slab");
@@ -149,6 +156,44 @@ public class EDLanguageProviderEnglish extends LanguageProvider {
         add(EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS.get(), "Big Wetstone Brick Stairs");
         add(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get(), "Big Wetstone Brick Slab");
         add(EDWalls.BIG_WETSTONE_BRICK_WALL.get(), "Big Wetstone Brick Wall");
+
+
+        add(EDBuildingBlocks.WHITE_ROCK_SALT.get(), "White Rock Salt");
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_STAIRS.get(), "White Rock Salt Stairs");
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_SLAB.get(), "White Rock Salt Slab");
+        add(EDWalls.WHITE_ROCK_SALT_WALL.get(), "White Rock Salt Wall");
+
+        add(EDBuildingBlocks.CHISELED_WHITE_ROCK_SALT.get(), "Chiseled White Rock Salt");
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_PILLAR.get(), "White Rock Salt Pillar");
+
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get(), "White Rock Salt Bricks");
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_STAIRS.get(), "White Rock Salt Brick Stairs");
+        add(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_SLAB.get(), "White Rock Salt Brick Slab");
+        add(EDWalls.WHITE_ROCK_SALT_BRICK_WALL.get(), "White Rock Salt Brick Wall");
+
+        add(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get(), "Smooth White Rock Salt");
+        add(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_STAIRS.get(), "Smooth White Rock Salt Stairs");
+        add(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_SLAB.get(), "Smooth White Rock Salt Slab");
+        add(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL.get(), "Smooth White Rock Salt Wall");
+
+
+        add(EDBuildingBlocks.PINK_ROCK_SALT.get(), "Pink Rock Salt");
+        add(EDBuildingBlocks.PINK_ROCK_SALT_STAIRS.get(), "Pink Rock Salt Stairs");
+        add(EDBuildingBlocks.PINK_ROCK_SALT_SLAB.get(), "Pink Rock Salt Slab");
+        add(EDWalls.PINK_ROCK_SALT_WALL.get(), "Pink Rock Salt Wall");
+
+        add(EDBuildingBlocks.CHISELED_PINK_ROCK_SALT.get(), "Chiseled Pink Rock Salt");
+        add(EDBuildingBlocks.PINK_ROCK_SALT_PILLAR.get(), "Pink Rock Salt Pillar");
+
+        add(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get(), "Pink Rock Salt Bricks");
+        add(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_STAIRS.get(), "Pink Rock Salt Brick Stairs");
+        add(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_SLAB.get(), "Pink Rock Salt Brick Slab");
+        add(EDWalls.PINK_ROCK_SALT_BRICK_WALL.get(), "Pink Rock Salt Brick Wall");
+
+        add(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get(), "Smooth Pink Rock Salt Salt");
+        add(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_STAIRS.get(), "Smooth Pink Rock Salt Stairs");
+        add(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_SLAB.get(), "Smooth Pink Rock Salt Slab");
+        add(EDWalls.SMOOTH_PINK_ROCK_SALT_WALL.get(), "Smooth Pink Rock Salt Wall");
 
         /* Items */
         add(EDModItems.WHITE_SALT.get(), "White Salt");

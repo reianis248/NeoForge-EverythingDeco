@@ -47,6 +47,11 @@ public class EDItemModelProvider extends ItemModelProvider {
         wallItem(EDWalls.RIVERSTONE_WALL, EDStoneBlocks.RIVERSTONE);
         wallItem(EDWalls.DARK_RIVERSTONE_WALL, EDStoneBlocks.DARK_RIVERSTONE);
         wallItem(EDWalls.WETSTONE_WALL, EDStoneBlocks.WETSTONE);
+        wallItem(EDWalls.WHITE_ROCK_SALT_WALL, EDBuildingBlocks.WHITE_ROCK_SALT);
+        wallItem(EDWalls.PINK_ROCK_SALT_WALL, EDBuildingBlocks.PINK_ROCK_SALT);
+
+        wallItem(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL, EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT);
+        wallItem(EDWalls.SMOOTH_PINK_ROCK_SALT_WALL, EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT);
 
         wallItem(EDWalls.COBBLESTONE_BRICK_WALL, EDBuildingBlocks.COBBLESTONE_BRICKS);
         wallItem(EDWalls.DEEPSLATE_BRICK_WALL, EDBuildingBlocks.DEEPSLATE_BRICKS);
@@ -54,6 +59,8 @@ public class EDItemModelProvider extends ItemModelProvider {
         wallItem(EDWalls.RIVERSTONE_BRICK_WALL, EDBuildingBlocks.RIVERSTONE_BRICKS);
         wallItem(EDWalls.DARK_RIVERSTONE_BRICK_WALL, EDBuildingBlocks.DARK_RIVERSTONE_BRICKS);
         wallItem(EDWalls.WETSTONE_BRICK_WALL, EDBuildingBlocks.WETSTONE_BRICKS);
+        wallItem(EDWalls.WHITE_ROCK_SALT_BRICK_WALL, EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS);
+        wallItem(EDWalls.PINK_ROCK_SALT_BRICK_WALL, EDBuildingBlocks.PINK_ROCK_SALT_BRICKS);
 
         wallItem(EDWalls.BIG_RIVERSTONE_BRICK_WALL, EDBuildingBlocks.BIG_RIVERSTONE_BRICKS);
         wallItem(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL, EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICKS);

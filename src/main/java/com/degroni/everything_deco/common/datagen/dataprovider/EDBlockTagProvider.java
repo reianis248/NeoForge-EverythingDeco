@@ -164,6 +164,45 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get())
                 .add(EDWalls.BIG_WETSTONE_BRICK_WALL.get())
 
+
+                .add(EDBuildingBlocks.WHITE_ROCK_SALT.get())
+                .add(EDBuildingBlocks.WHITE_ROCK_SALT_STAIRS.get())
+                .add(EDBuildingBlocks.WHITE_ROCK_SALT_SLAB.get())
+                .add(EDWalls.WHITE_ROCK_SALT_WALL.get())
+
+                .add(EDBuildingBlocks.CHISELED_WHITE_ROCK_SALT.get())
+                .add(EDBuildingBlocks.WHITE_ROCK_SALT_PILLAR.get())
+
+                .add(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get())
+                .add(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_SLAB.get())
+                .add(EDWalls.WHITE_ROCK_SALT_BRICK_WALL.get())
+
+                .add(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get())
+                .add(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_STAIRS.get())
+                .add(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_SLAB.get())
+                .add(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL.get())
+
+
+                .add(EDBuildingBlocks.PINK_ROCK_SALT.get())
+                .add(EDBuildingBlocks.PINK_ROCK_SALT_STAIRS.get())
+                .add(EDBuildingBlocks.PINK_ROCK_SALT_SLAB.get())
+                .add(EDWalls.PINK_ROCK_SALT_WALL.get())
+
+                .add(EDBuildingBlocks.CHISELED_PINK_ROCK_SALT.get())
+                .add(EDBuildingBlocks.PINK_ROCK_SALT_PILLAR.get())
+
+                .add(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get())
+                .add(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_STAIRS.get())
+                .add(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_SLAB.get())
+                .add(EDWalls.PINK_ROCK_SALT_BRICK_WALL.get())
+
+                .add(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get())
+                .add(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_STAIRS.get())
+                .add(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_SLAB.get())
+                .add(EDWalls.SMOOTH_PINK_ROCK_SALT_WALL.get())
+
+
                 .add(EDNaturalBlocks.TIN_ORE.get())
                 .add(EDNaturalBlocks.DEEPSLATE_TIN_ORE.get());
 
@@ -197,7 +236,18 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDMetalBlocks.CUT_IRON.get())
                 .add(EDMetalBlocks.CUT_IRON_STAIRS.get())
                 .add(EDMetalBlocks.CUT_IRON_SLAB.get())
-                .add(EDMetalBlocks.CHISELED_IRON.get());
+                .add(EDMetalBlocks.CHISELED_IRON.get())
+
+
+                .add(EDMetalBlocks.TIN_BLOCK.get())
+                .add(EDMetalBlocks.CUT_TIN.get())
+                .add(EDMetalBlocks.CUT_TIN_STAIRS.get())
+                .add(EDMetalBlocks.CUT_TIN_SLAB.get())
+                .add(EDMetalBlocks.CHISELED_TIN.get())
+                .add(EDMetalBlocks.TIN_GRATE.get())
+                .add(EDMetalBlocks.TIN_DOOR.get())
+                .add(EDMetalBlocks.TIN_TRAPDOOR.get())
+                .add(EDMetalBlocks.TIN_BARS.get());
 
 
         tag(BlockTags.WALLS)
@@ -225,7 +275,13 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get())
                 .add(EDWalls.WETSTONE_WALL.get())
                 .add(EDWalls.WETSTONE_BRICK_WALL.get())
-                .add(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
+                .add(EDWalls.BIG_WETSTONE_BRICK_WALL.get())
+                .add(EDWalls.WHITE_ROCK_SALT_WALL.get())
+                .add(EDWalls.WHITE_ROCK_SALT_BRICK_WALL.get())
+                .add(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL.get())
+                .add(EDWalls.PINK_ROCK_SALT_WALL.get())
+                .add(EDWalls.PINK_ROCK_SALT_BRICK_WALL.get())
+                .add(EDWalls.SMOOTH_PINK_ROCK_SALT_WALL.get());
 
         tag(EDTags.Blocks.RIVER_REPLACEABLES)
                 .addTag(BlockTags.BASE_STONE_OVERWORLD)

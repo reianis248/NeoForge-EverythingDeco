@@ -66,6 +66,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         blockItem(EDMetalBlocks.BRONZE_TRAPDOOR, "_bottom");
 
 
+
         blockWithItem(EDBuildingBlocks.COBBLESTONE_BRICKS);
         stairsBlock(EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS.get(), blockTexture(EDBuildingBlocks.COBBLESTONE_BRICKS.get()));
         slabBlock(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB.get(), blockTexture(EDBuildingBlocks.COBBLESTONE_BRICKS.get()), blockTexture(EDBuildingBlocks.COBBLESTONE_BRICKS.get()));
@@ -73,6 +74,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         /* Block Item */
         blockItem(EDBuildingBlocks.COBBLESTONE_BRICK_STAIRS);
         blockItem(EDBuildingBlocks.COBBLESTONE_BRICK_SLAB);
+
 
         blockWithItem(EDBuildingBlocks.DEEPSLATE_BRICKS);
         stairsBlock(EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS.get(), blockTexture(EDBuildingBlocks.DEEPSLATE_BRICKS.get()));
@@ -82,6 +84,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         blockItem(EDBuildingBlocks.DEEPSLATE_BRICK_STAIRS);
         blockItem(EDBuildingBlocks.DEEPSLATE_BRICK_SLAB);
 
+
         blockWithItem(EDBuildingBlocks.BLACKSTONE_BRICKS);
         stairsBlock(EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS.get(), blockTexture(EDBuildingBlocks.BLACKSTONE_BRICKS.get()));
         slabBlock(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB.get(), blockTexture(EDBuildingBlocks.BLACKSTONE_BRICKS.get()), blockTexture(EDBuildingBlocks.BLACKSTONE_BRICKS.get()));
@@ -89,6 +92,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         /* Block Item */
         blockItem(EDBuildingBlocks.BLACKSTONE_BRICK_STAIRS);
         blockItem(EDBuildingBlocks.BLACKSTONE_BRICK_SLAB);
+
 
         blockWithItem(EDStoneBlocks.RIVERSTONE);
         stairsBlock(EDBuildingBlocks.RIVERSTONE_STAIRS.get(), blockTexture(EDStoneBlocks.RIVERSTONE.get()));
@@ -114,6 +118,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         blockItem(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_STAIRS);
         blockItem(EDBuildingBlocks.BIG_RIVERSTONE_BRICK_SLAB);
 
+
         blockWithItem(EDStoneBlocks.DARK_RIVERSTONE);
         stairsBlock(EDBuildingBlocks.DARK_RIVERSTONE_STAIRS.get(), blockTexture(EDStoneBlocks.DARK_RIVERSTONE.get()));
         slabBlock(EDBuildingBlocks.DARK_RIVERSTONE_SLAB.get(), blockTexture(EDStoneBlocks.DARK_RIVERSTONE.get()), blockTexture(EDStoneBlocks.DARK_RIVERSTONE.get()));
@@ -138,6 +143,7 @@ public class EDBlockStateProvider extends BlockStateProvider {
         blockItem(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_STAIRS);
         blockItem(EDBuildingBlocks.BIG_DARK_RIVERSTONE_BRICK_SLAB);
 
+
         blockWithItem(EDStoneBlocks.WETSTONE);
         stairsBlock(EDBuildingBlocks.WETSTONE_STAIRS.get(), blockTexture(EDStoneBlocks.WETSTONE.get()));
         slabBlock(EDBuildingBlocks.WETSTONE_SLAB.get(), blockTexture(EDStoneBlocks.WETSTONE.get()), blockTexture(EDStoneBlocks.WETSTONE.get()));
@@ -161,6 +167,64 @@ public class EDBlockStateProvider extends BlockStateProvider {
         /* Block Item */
         blockItem(EDBuildingBlocks.BIG_WETSTONE_BRICK_STAIRS);
         blockItem(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB);
+
+
+        blockWithItem(EDBuildingBlocks.WHITE_ROCK_SALT);
+        stairsBlock(EDBuildingBlocks.WHITE_ROCK_SALT_STAIRS.get(), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT.get()));
+        slabBlock(EDBuildingBlocks.WHITE_ROCK_SALT_SLAB.get(), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT.get()), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT.get()));
+        setTwoCustomWallBlock(EDWalls.WHITE_ROCK_SALT_WALL.get(), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT.get()));
+        /* Block Item */
+        blockItem(EDBuildingBlocks.WHITE_ROCK_SALT_STAIRS);
+        blockItem(EDBuildingBlocks.WHITE_ROCK_SALT_SLAB);
+
+        blockWithItem(EDBuildingBlocks.CHISELED_WHITE_ROCK_SALT);
+        logBlock(((RotatedPillarBlock) EDBuildingBlocks.WHITE_ROCK_SALT_PILLAR.get()));
+        blockItem(EDBuildingBlocks.WHITE_ROCK_SALT_PILLAR);
+
+        blockWithItem(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS);
+        stairsBlock(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_STAIRS.get(), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get()));
+        slabBlock(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_SLAB.get(), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get()), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get()));
+        setTwoCustomWallBlock(EDWalls.WHITE_ROCK_SALT_BRICK_WALL.get(), blockTexture(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get()));
+        /* Block Item */
+        blockItem(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_STAIRS);
+        blockItem(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_SLAB);
+
+        blockWithItem(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT);
+        stairsBlock(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_STAIRS.get(), blockTexture(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get()));
+        slabBlock(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_SLAB.get(), blockTexture(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get()), blockTexture(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get()));
+        setTwoCustomWallBlock(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL.get(), blockTexture(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get()));
+        /* Block Item */
+        blockItem(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_STAIRS);
+        blockItem(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_SLAB);
+
+
+        blockWithItem(EDBuildingBlocks.PINK_ROCK_SALT);
+        stairsBlock(EDBuildingBlocks.PINK_ROCK_SALT_STAIRS.get(), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT.get()));
+        slabBlock(EDBuildingBlocks.PINK_ROCK_SALT_SLAB.get(), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT.get()), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT.get()));
+        setTwoCustomWallBlock(EDWalls.PINK_ROCK_SALT_WALL.get(), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT.get()));
+        /* Block Item */
+        blockItem(EDBuildingBlocks.PINK_ROCK_SALT_STAIRS);
+        blockItem(EDBuildingBlocks.PINK_ROCK_SALT_SLAB);
+
+        blockWithItem(EDBuildingBlocks.CHISELED_PINK_ROCK_SALT);
+        logBlock(((RotatedPillarBlock) EDBuildingBlocks.PINK_ROCK_SALT_PILLAR.get()));
+        blockItem(EDBuildingBlocks.PINK_ROCK_SALT_PILLAR);
+
+        blockWithItem(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS);
+        stairsBlock(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_STAIRS.get(), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get()));
+        slabBlock(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_SLAB.get(), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get()), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get()));
+        setTwoCustomWallBlock(EDWalls.PINK_ROCK_SALT_BRICK_WALL.get(), blockTexture(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get()));
+        /* Block Item */
+        blockItem(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_STAIRS);
+        blockItem(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_SLAB);
+
+        blockWithItem(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT);
+        stairsBlock(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_STAIRS.get(), blockTexture(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get()));
+        slabBlock(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_SLAB.get(), blockTexture(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get()), blockTexture(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get()));
+        setTwoCustomWallBlock(EDWalls.SMOOTH_PINK_ROCK_SALT_WALL.get(), blockTexture(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get()));
+        /* Block Item */
+        blockItem(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_STAIRS);
+        blockItem(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_SLAB);
 
 
 

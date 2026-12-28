@@ -131,6 +131,44 @@ public class EverythingDecoCreativeTabs {
                         output.accept(EDBuildingBlocks.BIG_WETSTONE_BRICK_SLAB.get());
                         output.accept(EDWalls.BIG_WETSTONE_BRICK_WALL.get());
 
+
+                        output.accept(EDBuildingBlocks.WHITE_ROCK_SALT.get());
+                        output.accept(EDBuildingBlocks.WHITE_ROCK_SALT_STAIRS.get());
+                        output.accept(EDBuildingBlocks.WHITE_ROCK_SALT_SLAB.get());
+                        output.accept(EDWalls.WHITE_ROCK_SALT_WALL.get());
+
+                        output.accept(EDBuildingBlocks.CHISELED_WHITE_ROCK_SALT.get());
+                        output.accept(EDBuildingBlocks.WHITE_ROCK_SALT_PILLAR.get());
+
+                        output.accept(EDBuildingBlocks.WHITE_ROCK_SALT_BRICKS.get());
+                        output.accept(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.WHITE_ROCK_SALT_BRICK_SLAB.get());
+                        output.accept(EDWalls.WHITE_ROCK_SALT_BRICK_WALL.get());
+
+                        output.accept(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT.get());
+                        output.accept(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_STAIRS.get());
+                        output.accept(EDBuildingBlocks.SMOOTH_WHITE_ROCK_SALT_SLAB.get());
+                        output.accept(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL.get());
+
+
+                        output.accept(EDBuildingBlocks.PINK_ROCK_SALT.get());
+                        output.accept(EDBuildingBlocks.PINK_ROCK_SALT_STAIRS.get());
+                        output.accept(EDBuildingBlocks.PINK_ROCK_SALT_SLAB.get());
+                        output.accept(EDWalls.PINK_ROCK_SALT_WALL.get());
+
+                        output.accept(EDBuildingBlocks.CHISELED_PINK_ROCK_SALT.get());
+                        output.accept(EDBuildingBlocks.PINK_ROCK_SALT_PILLAR.get());
+
+                        output.accept(EDBuildingBlocks.PINK_ROCK_SALT_BRICKS.get());
+                        output.accept(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_STAIRS.get());
+                        output.accept(EDBuildingBlocks.PINK_ROCK_SALT_BRICK_SLAB.get());
+                        output.accept(EDWalls.PINK_ROCK_SALT_BRICK_WALL.get());
+
+                        output.accept(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT.get());
+                        output.accept(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_STAIRS.get());
+                        output.accept(EDBuildingBlocks.SMOOTH_PINK_ROCK_SALT_SLAB.get());
+                        output.accept(EDWalls.SMOOTH_PINK_ROCK_SALT_WALL.get());
+
                         /* ITEMS */
                         output.accept(EDModItems.WHITE_SALT.get());
                         output.accept(EDModItems.PINK_SALT.get());

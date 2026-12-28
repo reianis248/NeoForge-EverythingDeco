@@ -24,6 +24,12 @@
     "everything_deco:big_dark_riverstone_brick_wall",
     "everything_deco:wetstone_wall",
     "everything_deco:wetstone_brick_wall",
-    "everything_deco:big_wetstone_brick_wall"
+    "everything_deco:big_wetstone_brick_wall",
+    "everything_deco:white_rock_salt_wall",
+    "everything_deco:white_rock_salt_brick_wall",
+    "everything_deco:smooth_white_rock_salt_wall",
+    "everything_deco:pink_rock_salt_wall",
+    "everything_deco:pink_rock_salt_brick_wall",
+    "everything_deco:smooth_pink_rock_salt_wall"
   ]
 }
