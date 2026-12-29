@@ -268,14 +268,24 @@ public class EDBlockTagProvider extends BlockTagsProvider {
                 .add(EDWalls.SMALL_CHERRY_LOG.get())
                 .add(EDWalls.STRIPPED_SMALL_CHERRY_LOG.get())
                 .add(EDWalls.SMALL_CACTUS.get())
+
+
+                .add(EDWalls.COBBLESTONE_BRICK_WALL.get())
+                .add(EDWalls.DEEPSLATE_BRICK_WALL.get())
                 .add(EDWalls.BLACKSTONE_BRICK_WALL.get())
+
                 .add(EDWalls.RIVERSTONE_WALL.get())
+                .add(EDWalls.RIVERSTONE_BRICK_WALL.get())
+                .add(EDWalls.BIG_RIVERSTONE_BRICK_WALL.get())
+
                 .add(EDWalls.DARK_RIVERSTONE_WALL.get())
                 .add(EDWalls.DARK_RIVERSTONE_BRICK_WALL.get())
                 .add(EDWalls.BIG_DARK_RIVERSTONE_BRICK_WALL.get())
+
                 .add(EDWalls.WETSTONE_WALL.get())
                 .add(EDWalls.WETSTONE_BRICK_WALL.get())
                 .add(EDWalls.BIG_WETSTONE_BRICK_WALL.get())
+
                 .add(EDWalls.WHITE_ROCK_SALT_WALL.get())
                 .add(EDWalls.WHITE_ROCK_SALT_BRICK_WALL.get())
                 .add(EDWalls.SMOOTH_WHITE_ROCK_SALT_WALL.get())

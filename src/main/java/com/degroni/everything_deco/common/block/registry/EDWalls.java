@@ -152,63 +152,63 @@ public class EDWalls {
                     .sound(SoundType.WOOL)));
 
 
-    public static final DeferredBlock<WallBlock> RIVERSTONE_WALL = registerWallBlock(
+    public static final DeferredBlock<CogworkWallBlock> RIVERSTONE_WALL = registerWallBlock(
             "riverstone_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
-    public static final DeferredBlock<WallBlock> DARK_RIVERSTONE_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> DARK_RIVERSTONE_WALL = registerWallBlock(
             "dark_riverstone_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
-    public static final DeferredBlock<WallBlock> WETSTONE_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> WETSTONE_WALL = registerWallBlock(
             "wetstone_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
-    public static final DeferredBlock<WallBlock> WHITE_ROCK_SALT_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> WHITE_ROCK_SALT_WALL = registerWallBlock(
             "white_rock_salt_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
-    public static final DeferredBlock<WallBlock> PINK_ROCK_SALT_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<CogworkWallBlock> PINK_ROCK_SALT_WALL = registerWallBlock(
             "pink_rock_salt_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
 
-    public static final DeferredBlock<WallBlock> SMOOTH_WHITE_ROCK_SALT_WALL = registerWallBlock(
+    public static final DeferredBlock<CogworkWallBlock> SMOOTH_WHITE_ROCK_SALT_WALL = registerWallBlock(
             "smooth_white_rock_salt_wall",
-            () -> new WallBlock(BlockBehaviour.Properties.of()));
-    public static final DeferredBlock<WallBlock> SMOOTH_PINK_ROCK_SALT_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()));
+    public static final DeferredBlock<CogworkWallBlock> SMOOTH_PINK_ROCK_SALT_WALL = registerWallBlock(
             "smooth_pink_rock_salt_wall",
-            () -> new WallBlock(BlockBehaviour.Properties.of()));
+            () -> new CogworkWallBlock(BlockBehaviour.Properties.of()));
 
-    public static final DeferredBlock<WallBlock> COBBLESTONE_BRICK_WALL = registerWallBlock(
+    public static final DeferredBlock<CogworkWallBlock> COBBLESTONE_BRICK_WALL = registerWallBlock(
             "cobblestone_brick_wall",
-            () -> new WallBlock(blackstoneProperties()));
-    public static final DeferredBlock<WallBlock> DEEPSLATE_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(blackstoneProperties()));
+    public static final DeferredBlock<CogworkWallBlock> DEEPSLATE_BRICK_WALL = registerWallBlock(
             "deepslate_bricks_wall",
-            () -> new WallBlock(blackstoneProperties()));
-    public static final DeferredBlock<WallBlock> BLACKSTONE_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(blackstoneProperties()));
+    public static final DeferredBlock<CogworkWallBlock> BLACKSTONE_BRICK_WALL = registerWallBlock(
             "blackstone_brick_wall",
-            () -> new WallBlock(blackstoneProperties()));
-    public static final DeferredBlock<WallBlock> RIVERSTONE_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(blackstoneProperties()));
+    public static final DeferredBlock<CogworkWallBlock> RIVERSTONE_BRICK_WALL = registerWallBlock(
             "riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
-    public static final DeferredBlock<WallBlock> DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
             "dark_riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
-    public static final DeferredBlock<WallBlock> WETSTONE_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> WETSTONE_BRICK_WALL = registerWallBlock(
             "wetstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
-    public static final DeferredBlock<WallBlock> WHITE_ROCK_SALT_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> WHITE_ROCK_SALT_BRICK_WALL = registerWallBlock(
             "white_rock_salt_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
-    public static final DeferredBlock<WallBlock> PINK_ROCK_SALT_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.CALCITE)));
+    public static final DeferredBlock<CogworkWallBlock> PINK_ROCK_SALT_BRICK_WALL = registerWallBlock(
             "pink_rock_salt_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.PINK_SAND)));
 
-    public static final DeferredBlock<WallBlock> BIG_RIVERSTONE_BRICK_WALL = registerWallBlock(
+    public static final DeferredBlock<CogworkWallBlock> BIG_RIVERSTONE_BRICK_WALL = registerWallBlock(
             "big_riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
-    public static final DeferredBlock<WallBlock> BIG_DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.RIVERSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> BIG_DARK_RIVERSTONE_BRICK_WALL = registerWallBlock(
             "big_dark_riverstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
-    public static final DeferredBlock<WallBlock> BIG_WETSTONE_BRICK_WALL = registerWallBlock(
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+    public static final DeferredBlock<CogworkWallBlock> BIG_WETSTONE_BRICK_WALL = registerWallBlock(
             "big_wetstone_brick_wall",
-            () -> new WallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
+            () -> new CogworkWallBlock(calciteStoneProperties(CogworkMapColor.DARKSTONE)));
 
 //    public static final DeferredBlock<WallBlock> RIVERSTONE_WALL = registerWallBlock(
 //            "riverstone_wall",
